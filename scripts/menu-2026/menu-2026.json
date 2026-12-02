@@ -139,7 +139,7 @@
           "nameJp": "餃子",
           "description": {
             "fr": "Raviolis grillés. Garniture au choix : poulet, porc ou légumes.",
-            "en": "Pan-fried dumplings. Filling of your choice: chicken, pork or vegetables.",
+            "en": "Pan-fried dumplings with your choice of chicken, pork or vegetable filling.",
             "de": "Gebratene Teigtaschen. Füllung nach Wahl: Huhn, Schwein oder Gemüse.",
             "it": "Ravioli alla piastra. Ripieno a scelta: pollo, maiale o verdure.",
             "zh": "日式煎饺。馅料任选：鸡肉、猪肉或蔬菜。"
@@ -165,7 +165,7 @@
           "description": {
             "fr": "Boulettes fondantes au poulpe",
             "en": "Melt-in-the-mouth octopus balls",
-            "de": "Zart schmelzende Bällchen mit Oktopus",
+            "de": "Bällchen mit Oktopus, innen zart und weich",
             "it": "Polpettine morbide al polpo",
             "zh": "软嫩的章鱼小丸子"
           },
@@ -178,13 +178,7 @@
         },
         {
           "key": "edamame",
-          "name": {
-            "fr": "Edamame",
-            "en": "Edamame",
-            "de": "Edamame",
-            "it": "Edamame",
-            "zh": "Edamame（盐水毛豆）"
-          },
+          "name": { "fr": "Edamame", "en": "Edamame", "de": "Edamame", "it": "Edamame", "zh": "Edamame（毛豆）" },
           "nameJp": "枝豆",
           "description": {
             "fr": "Fèves de soja à la fleur de sel",
@@ -216,7 +210,7 @@
         "en": "Our specialities made with white sesame.",
         "de": "Unsere Spezialitäten mit weißem Sesam.",
         "it": "Le nostre specialità a base di sesamo bianco.",
-        "zh": "本店以白芝麻为基础的招牌料理。"
+        "zh": "本店招牌面，均以白芝麻为基底。"
       },
       "items": [
         {
@@ -231,7 +225,7 @@
           "description": {
             "fr": "Bouillon de poulet au sésame, huile de piment, bœuf haché, pousses de soja, pak-choï, daikon et demi-œuf mariné.",
             "en": "Sesame chicken broth, chili oil, minced beef, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
-            "de": "Hühnerbrühe mit Sesam, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+            "de": "Sesam-Hühnerbrühe, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
             "it": "Brodo di pollo al sesamo, olio al peperoncino, manzo macinato, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
             "zh": "芝麻鸡汤底，配辣油、牛肉末、豆芽、小白菜、白萝卜和半颗溏心蛋。"
           },
@@ -247,12 +241,12 @@
             "en": "Yasai Ramen",
             "de": "Yasai Ramen",
             "it": "Yasai Ramen",
-            "zh": "Yasai Ramen（素食担担拉面）"
+            "zh": "Yasai Ramen（蔬菜拉面）"
           },
           "description": {
             "fr": "Bouillon de légumes au sésame, huile de piment, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
             "en": "Sesame vegetable broth, chili oil, teriyaki tofu, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
-            "de": "Gemüsebrühe mit Sesam, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+            "de": "Sesam-Gemüsebrühe, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
             "it": "Brodo vegetale al sesamo, olio al peperoncino, tofu teriyaki, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
             "zh": "芝麻蔬菜汤底，配辣油、照烧豆腐、豆芽、小白菜、白萝卜和半颗溏心蛋。"
           },
@@ -271,9 +265,9 @@
           },
           "description": {
             "fr": "Nouilles à mélanger sans bouillon, pâte de sésame, huile de piment, bœuf haché, œuf onsen et cébette.",
-            "en": "Noodles to mix without broth, sesame paste, chili oil, minced beef, onsen egg (slow-cooked) and spring onion.",
-            "de": "Nudeln zum Mischen ohne Brühe, Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel.",
-            "it": "Noodles da mescolare senza brodo, pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto.",
+            "en": "Brothless noodles with sesame paste, chili oil, minced beef, a slow-cooked onsen egg and spring onion. Mix before eating.",
+            "de": "Nudeln ohne Brühe mit Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel. Vor dem Essen alles vermengen.",
+            "it": "Noodles senza brodo da mescolare con pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto.",
             "zh": "无汤拌面，配芝麻酱、辣油、牛肉末、温泉蛋和葱花。"
           },
           "price": 15.9
@@ -289,7 +283,7 @@
           },
           "description": {
             "fr": "Nouilles et garnitures à tremper dans un bouillon au sésame pimenté : œuf mariné, cébette et bambou.",
-            "en": "Noodles and toppings to dip in a spicy sesame broth: marinated egg, spring onion and bamboo shoots.",
+            "en": "Noodles, marinated egg, spring onion and bamboo shoots, served with a spicy sesame broth for dipping.",
             "de": "Nudeln und Toppings zum Eintauchen in eine scharfe Sesambrühe: mariniertes Ei, Frühlingszwiebel und Bambussprossen.",
             "it": "Noodles e condimenti da intingere in un brodo al sesamo piccante: uovo marinato, cipollotto e germogli di bambù.",
             "zh": "面条和配料蘸香辣芝麻汤享用：溏心蛋、葱花和笋干。"
@@ -322,8 +316,8 @@
           },
           "description": {
             "fr": "Bouillon de poulet clair au jus de yuzu, chashu de poulet, demi-œuf mariné, cébette, bambou et pak-choï.",
-            "en": "Clear chicken broth with yuzu juice, chashu (braised chicken), half a marinated egg, spring onion, bamboo shoots and bok choy.",
-            "de": "Klare Hühnerbrühe mit Yuzusaft, Hähnchen-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+            "en": "Clear chicken broth with yuzu juice, chicken chashu, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+            "de": "Klare Hühnerbrühe mit Yuzusaft, Hähnchen-Chashu, einem halben marinierten Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
             "it": "Brodo di pollo chiaro al succo di yuzu, chashu di pollo, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
             "zh": "清鸡汤底加柚子汁，配鸡肉叉烧、半颗溏心蛋、葱花、笋干和小白菜。"
           },
@@ -341,7 +335,7 @@
           },
           "description": {
             "fr": "Bouillon de poulet clair, chashu de porc, demi-œuf mariné, cébette, bambou et pak-choï.",
-            "en": "Clear chicken broth, chashu (braised pork), half a marinated egg, spring onion, bamboo shoots and bok choy.",
+            "en": "Clear chicken broth, pork chashu, half a marinated egg, spring onion, bamboo shoots and bok choy.",
             "de": "Klare Hühnerbrühe, Schweine-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
             "it": "Brodo di pollo chiaro, chashu di maiale, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
             "zh": "清鸡汤底，配猪肉叉烧、半颗溏心蛋、葱花、笋干和小白菜。"
@@ -361,8 +355,8 @@
           },
           "description": {
             "fr": "Bouillon de poulet, chashu de poulet, ravioli de poulet, demi-œuf mariné, cébette, bambou et pak-choï.",
-            "en": "Chicken broth, chashu (braised chicken), chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy.",
-            "de": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wan-Tans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+            "en": "Chicken broth, chicken chashu, chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+            "de": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wantans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
             "it": "Brodo di pollo, chashu di pollo, ravioli di pollo, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
             "zh": "鸡汤底，配鸡肉叉烧、鸡肉云吞、半颗溏心蛋、葱花、笋干和小白菜。"
           },
@@ -380,8 +374,8 @@
           },
           "description": {
             "fr": "Bouillon de poulet épais au miso rouge, chashu de porc, demi-œuf mariné, cébette et pousses de soja.",
-            "en": "Rich chicken broth with red miso, chashu (braised pork), half a marinated egg, spring onion and bean sprouts.",
-            "de": "Kräftige Hühnerbrühe mit rotem Miso, Schweine-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel und Sojasprossen.",
+            "en": "Thick chicken broth with red miso, pork chashu, half a marinated egg, spring onion and bean sprouts.",
+            "de": "Sämige Hühnerbrühe mit rotem Miso, Schweine-Chashu, einem halben marinierten Ei, Frühlingszwiebel und Sojasprossen.",
             "it": "Brodo di pollo denso al miso rosso, chashu di maiale, mezzo uovo marinato, cipollotto e germogli di soia.",
             "zh": "红味噌浓鸡汤底，配猪肉叉烧、半颗溏心蛋、葱花和豆芽。"
           },
@@ -400,7 +394,7 @@
           "description": {
             "fr": "Bouillon de légumes au miso rouge, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
             "en": "Vegetable broth with red miso, teriyaki tofu, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
-            "de": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+            "de": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und einem halben marinierten Ei.",
             "it": "Brodo vegetale al miso rosso, tofu teriyaki, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
             "zh": "红味噌蔬菜汤底，配照烧豆腐、豆芽、小白菜、白萝卜和半颗溏心蛋。"
           },
@@ -423,8 +417,8 @@
       "nameJp": "まぜそば",
       "description": {
         "fr": "Nouilles à mélanger, sans bouillon.",
-        "en": "Noodles to mix, without broth.",
-        "de": "Nudeln zum Mischen, ohne Brühe.",
+        "en": "Noodles served without broth, with toppings to mix in.",
+        "de": "Nudeln ohne Brühe. Vor dem Essen mit den Toppings vermengen.",
         "it": "Noodles da mescolare, senza brodo.",
         "zh": "无汤拌面，拌匀后享用。"
       },
@@ -575,14 +569,14 @@
         "en": "For children under 10.",
         "de": "Für Kinder unter 10 Jahren.",
         "it": "Per bambini sotto i 10 anni.",
-        "zh": "适合10岁以下儿童。"
+        "zh": "供未满10岁的儿童享用。"
       },
       "footnote": {
         "fr": "Inclus : un sirop à l'eau et une boule de glace au choix.",
-        "en": "Includes a syrup with water and a scoop of ice cream of your choice.",
-        "de": "Inklusive: ein Sirup mit Wasser und eine Eiskugel nach Wahl.",
-        "it": "Incluso: uno sciroppo con acqua e una pallina di gelato a scelta.",
-        "zh": "含一杯果味糖浆水和一个自选口味冰淇淋球。"
+        "en": "Includes water with flavoured syrup and a scoop of ice cream of your choice.",
+        "de": "Im Menü enthalten: Wasser mit Sirup und eine Kugel Eis nach Wahl.",
+        "it": "Il menù comprende uno sciroppo diluito in acqua e una pallina di gelato a scelta.",
+        "zh": "含一杯风味糖浆水和一球冰淇淋（口味自选）。"
       },
       "items": [
         {
@@ -603,7 +597,7 @@
           },
           "description": {
             "fr": "Nouilles épaisses, deux karaage, edamame et demi-œuf mariné.",
-            "en": "Thick noodles, two karaage (fried chicken), edamame and half a marinated egg.",
+            "en": "Thick noodles, two pieces of karaage (fried chicken), edamame and half a marinated egg.",
             "de": "Dicke Nudeln, zwei Karaage (frittiertes Hähnchen), Edamame und ein halbes mariniertes Ei.",
             "it": "Noodles spessi, due karaage (pollo fritto), edamame e mezzo uovo marinato.",
             "zh": "粗面、两块日式炸鸡、毛豆和半颗溏心蛋。"
@@ -646,10 +640,10 @@
       "nameJp": "追加トッピング",
       "description": {
         "fr": "Complétez votre bol avec nos extras.",
-        "en": "Top up your bowl with our extras.",
-        "de": "Ergänzen Sie Ihre Schüssel mit unseren Extras.",
+        "en": "Customise your bowl with our extras.",
+        "de": "Ergänzen Sie Ihr Gericht mit unseren Extras.",
         "it": "Completa la tua ciotola con i nostri extra.",
-        "zh": "可为您的面碗加料。"
+        "zh": "可按喜好给面加料。"
       },
       "items": [
         {
@@ -718,10 +712,10 @@
           },
           "description": {
             "fr": "Mini financier matcha, macaron exotique, mochi sésame noir et une boule de glace",
-            "en": "Mini matcha financier, exotic macaron, black sesame mochi and a scoop of ice cream",
+            "en": "Mini matcha financier, tropical macaron, black sesame mochi and a scoop of ice cream",
             "de": "Mini-Financier mit Matcha, exotisches Macaron, Mochi mit schwarzem Sesam und eine Eiskugel",
             "it": "Mini financier al matcha, macaron esotico, mochi al sesamo nero e una pallina di gelato",
-            "zh": "迷你抹茶费南雪、异国风味马卡龙、黑芝麻麻糬和一个冰淇淋球"
+            "zh": "迷你抹茶费南雪、热带风味马卡龙、黑芝麻麻糬和一个冰淇淋球"
           },
           "price": 9.9,
           "legacyIds": ["item-e3480284", "item-e3480283"]
@@ -730,7 +724,7 @@
           "key": "duo-mochis-glaces",
           "name": {
             "fr": "Duo de mochis glacés",
-            "en": "Duo of mochi ice cream",
+            "en": "Mochi ice cream duo",
             "de": "Mochi-Eis-Duo",
             "it": "Duo di mochi gelato",
             "zh": "冰淇淋麻糬双拼"
@@ -763,7 +757,7 @@
             "fr": "Tiramisu framboise & litchi",
             "en": "Raspberry & lychee tiramisu",
             "de": "Himbeer-Litschi-Tiramisu",
-            "it": "Tiramisù lampone e litchi",
+            "it": "Tiramisù al lampone e litchi",
             "zh": "覆盆子荔枝提拉米苏"
           },
           "price": 6.9,
@@ -773,7 +767,7 @@
           "key": "boule-de-glace",
           "name": {
             "fr": "Boule de glace au choix",
-            "en": "Scoop of ice cream of your choice",
+            "en": "Scoop of ice cream (flavour of your choice)",
             "de": "Eiskugel nach Wahl",
             "it": "Pallina di gelato a scelta",
             "zh": "自选口味冰淇淋球"
@@ -799,8 +793,8 @@
           "key": "asahi",
           "name": {
             "fr": "Asahi ~ 5°",
-            "en": "Asahi ~ 5°",
-            "de": "Asahi ~ 5°",
+            "en": "Asahi ~ 5%",
+            "de": "Asahi ~ 5 % vol",
             "it": "Asahi ~ 5°",
             "zh": "Asahi ~ 5°"
           },
@@ -845,8 +839,8 @@
           "key": "asahi-super-dry",
           "name": {
             "fr": "Asahi Super Dry ~ 5°",
-            "en": "Asahi Super Dry ~ 5°",
-            "de": "Asahi Super Dry ~ 5°",
+            "en": "Asahi Super Dry ~ 5%",
+            "de": "Asahi Super Dry ~ 5 % vol",
             "it": "Asahi Super Dry ~ 5°",
             "zh": "Asahi Super Dry ~ 5°"
           },
@@ -864,10 +858,10 @@
           "key": "coedo-ipa",
           "name": {
             "fr": "Coedo IPA ~ 4,5°",
-            "en": "Coedo IPA ~ 4,5°",
-            "de": "Coedo IPA ~ 4,5°",
+            "en": "Coedo IPA ~ 4.5%",
+            "de": "Coedo IPA ~ 4,5 % vol",
             "it": "Coedo IPA ~ 4,5°",
-            "zh": "Coedo IPA ~ 4,5°"
+            "zh": "Coedo IPA ~ 4.5°"
           },
           "subgroup": {
             "fr": "Bouteilles",
@@ -980,10 +974,10 @@
           },
           "description": {
             "fr": "Déclinaison au gingembre.",
-            "en": "The ginger version.",
+            "en": "A ginger twist on the highball.",
             "de": "Die Variante mit Ingwer.",
             "it": "La variante allo zenzero.",
-            "zh": "生姜风味版本。"
+            "zh": "生姜风味款。"
           },
           "price": 9,
           "legacyIds": ["item-e3886808"]
@@ -1038,9 +1032,9 @@
           "name": { "fr": "Nana", "en": "Nana", "de": "Nana", "it": "Nana", "zh": "Nana" },
           "description": {
             "fr": "Gin, litchi, rose, citron et limonade.",
-            "en": "Gin, lychee, rose, lemon and lemonade.",
+            "en": "Gin, lychee, rose, lemon and sparkling lemonade.",
             "de": "Gin, Litschi, Rose, Zitrone und Limonade.",
-            "it": "Gin, litchi, rosa, limone e limonata.",
+            "it": "Gin, litchi, rosa, limone e limonata frizzante.",
             "zh": "金酒、荔枝、玫瑰、柠檬和柠檬汽水。"
           },
           "price": 9,
@@ -1077,9 +1071,9 @@
           "name": { "fr": "Lovely", "en": "Lovely", "de": "Lovely", "it": "Lovely", "zh": "Lovely" },
           "description": {
             "fr": "Rose, litchi, citron et limonade.",
-            "en": "Rose, lychee, lemon and lemonade.",
+            "en": "Rose, lychee, lemon and sparkling lemonade.",
             "de": "Rose, Litschi, Zitrone und Limonade.",
-            "it": "Rosa, litchi, limone e limonata.",
+            "it": "Rosa, litchi, limone e limonata frizzante.",
             "zh": "玫瑰、荔枝、柠檬和柠檬汽水。"
           },
           "prices": [{ "quantity": 30, "unit": "cl", "price": 7.5 }],
@@ -1097,9 +1091,9 @@
           "key": "yuzu-maison",
           "name": {
             "fr": "Yuzu maison",
-            "en": "Homemade yuzu",
-            "de": "Yuzu hausgemacht",
-            "it": "Yuzu fatto in casa",
+            "en": "Homemade yuzu iced tea",
+            "de": "Hausgemachter Yuzu-Eistee",
+            "it": "Tè freddo allo yuzu fatto in casa",
             "zh": "自制柚子冰茶"
           },
           "description": {
@@ -1149,9 +1143,9 @@
           "name": { "fr": "Ramune", "en": "Ramune", "de": "Ramune", "it": "Ramune", "zh": "Ramune（波子汽水）" },
           "description": {
             "fr": "Au choix : yuzu, fraise ou litchi.",
-            "en": "Japanese soda, choice of yuzu, strawberry or lychee.",
+            "en": "Japanese soda. Choice of yuzu, strawberry or lychee.",
             "de": "Japanische Limonade, nach Wahl: Yuzu, Erdbeere oder Litschi.",
-            "it": "Bibita giapponese, a scelta: yuzu, fragola o litchi.",
+            "it": "Bibita giapponese. Gusti a scelta: yuzu, fragola o litchi.",
             "zh": "日本汽水，口味可选：柚子、草莓或荔枝。"
           },
           "prices": [{ "quantity": 20, "unit": "cl", "price": 5.6 }],
@@ -1173,14 +1167,14 @@
           "key": "sirop-a-leau",
           "name": {
             "fr": "Sirop à l'eau",
-            "en": "Syrup with water",
-            "de": "Sirup mit Wasser",
-            "it": "Sciroppo con acqua",
-            "zh": "果味糖浆水"
+            "en": "Water with flavoured syrup",
+            "de": "Wasser mit Sirup",
+            "it": "Acqua e sciroppo",
+            "zh": "风味糖浆水"
           },
           "description": {
             "fr": "grenadine, fraise, citron, pêche, litchi, passion ou rose.",
-            "en": "grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+            "en": "Grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
             "de": "Grenadine, Erdbeere, Zitrone, Pfirsich, Litschi, Passionsfrucht oder Rose.",
             "it": "granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
             "zh": "红石榴、草莓、柠檬、蜜桃、荔枝、百香果或玫瑰。"
@@ -1190,18 +1184,12 @@
         },
         {
           "key": "diabolo",
-          "name": {
-            "fr": "Diabolo",
-            "en": "Diabolo",
-            "de": "Diabolo",
-            "it": "Diabolo",
-            "zh": "Diabolo（果味汽水）"
-          },
+          "name": { "fr": "Diabolo", "en": "Diabolo", "de": "Diabolo", "it": "Diabolo", "zh": "糖浆柠檬汽水" },
           "description": {
             "fr": "grenadine, fraise, citron, pêche, litchi, passion ou rose.",
-            "en": "Lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+            "en": "Sparkling lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
             "de": "Limonade mit Sirup: Grenadine, Erdbeere, Zitrone, Pfirsich, Litschi, Passionsfrucht oder Rose.",
-            "it": "Limonata con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+            "it": "Limonata frizzante con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
             "zh": "柠檬汽水加糖浆：红石榴、草莓、柠檬、蜜桃、荔枝、百香果或玫瑰。"
           },
           "price": 3.5,
@@ -1225,7 +1213,7 @@
           "key": "lisbeth",
           "name": {
             "fr": "Lisbeth bleu, verte, rouge",
-            "en": "Lisbeth blue, green, red",
+            "en": "Lisbeth (blue, green or red)",
             "de": "Lisbeth blau, grün, rot",
             "it": "Lisbeth blu, verde, rossa",
             "zh": "Lisbeth（蓝标、绿标、红标）"
@@ -1249,19 +1237,19 @@
       "description": {
         "fr": "Service de 10cl, sauf trio.",
         "en": "Served in 10cl glasses, except the tasting trio.",
-        "de": "Ausschank zu 10cl, außer Verkostungs-Trio.",
-        "it": "Servito da 10cl, tranne il trio degustazione.",
-        "zh": "每杯10cl（品鉴三杯除外）。"
+        "de": "Je 10cl, außer beim Verkostungs-Trio.",
+        "it": "10cl al bicchiere, tranne la degustazione di tre sakè.",
+        "zh": "每杯10cl（三杯品鉴组合除外）。"
       },
       "items": [
         {
           "key": "zaku",
           "name": {
             "fr": "Zaku ~ 15,5°",
-            "en": "Zaku ~ 15,5°",
-            "de": "Zaku ~ 15,5°",
+            "en": "Zaku ~ 15.5%",
+            "de": "Zaku ~ 15,5 % vol",
             "it": "Zaku ~ 15,5°",
-            "zh": "Zaku ~ 15,5°"
+            "zh": "Zaku ~ 15.5°"
           },
           "price": 9.8
         },
@@ -1269,29 +1257,29 @@
           "key": "kinrei",
           "name": {
             "fr": "Kinrei ~ 15,5°",
-            "en": "Kinrei ~ 15,5°",
-            "de": "Kinrei ~ 15,5°",
+            "en": "Kinrei ~ 15.5%",
+            "de": "Kinrei ~ 15,5 % vol",
             "it": "Kinrei ~ 15,5°",
-            "zh": "Kinrei ~ 15,5°"
+            "zh": "Kinrei ~ 15.5°"
           },
           "description": {
             "fr": "Rond, fruité et soyeux.",
             "en": "Round, fruity and silky.",
             "de": "Rund, fruchtig und seidig.",
             "it": "Rotondo, fruttato e setoso.",
-            "zh": "圆润、果香、丝滑。"
+            "zh": "口感圆润丝滑，带有果香。"
           },
           "price": 9.8
         },
         {
           "key": "fu",
-          "name": { "fr": "Fu ~ 8°", "en": "Fu ~ 8°", "de": "Fu ~ 8°", "it": "Fu ~ 8°", "zh": "Fu ~ 8°" },
+          "name": { "fr": "Fu ~ 8°", "en": "Fu ~ 8%", "de": "Fu ~ 8 % vol", "it": "Fu ~ 8°", "zh": "Fu ~ 8°" },
           "description": {
             "fr": "Fruité, très léger.",
             "en": "Fruity, very light.",
             "de": "Fruchtig, sehr leicht.",
             "it": "Fruttato, molto leggero.",
-            "zh": "果香，十分轻盈。"
+            "zh": "带有果香，口感十分轻盈。"
           },
           "price": 9.8
         },
@@ -1299,10 +1287,10 @@
           "key": "jidai-okure",
           "name": {
             "fr": "Jidai okure ~ 15,5°",
-            "en": "Jidai okure ~ 15,5°",
-            "de": "Jidai okure ~ 15,5°",
+            "en": "Jidai okure ~ 15.5%",
+            "de": "Jidai okure ~ 15,5 % vol",
             "it": "Jidai okure ~ 15,5°",
-            "zh": "Jidai okure ~ 15,5°"
+            "zh": "Jidai okure ~ 15.5°"
           },
           "description": {
             "fr": "Rond et équilibré.",
@@ -1318,10 +1306,10 @@
           "key": "junmaishu",
           "name": {
             "fr": "Junmaishu ~ 15,5°",
-            "en": "Junmaishu ~ 15,5°",
-            "de": "Junmaishu ~ 15,5°",
+            "en": "Junmaishu ~ 15.5%",
+            "de": "Junmaishu ~ 15,5 % vol",
             "it": "Junmaishu ~ 15,5°",
-            "zh": "Junmaishu ~ 15,5°"
+            "zh": "Junmaishu ~ 15.5°"
           },
           "description": {
             "fr": "Puissant et riche.",
@@ -1336,10 +1324,10 @@
           "key": "atelier-du-sake",
           "name": {
             "fr": "Atelier du saké ~ 17,5°",
-            "en": "Atelier du saké ~ 17,5°",
-            "de": "Atelier du saké ~ 17,5°",
+            "en": "Atelier du saké ~ 17.5%",
+            "de": "Atelier du saké ~ 17,5 % vol",
             "it": "Atelier du saké ~ 17,5°",
-            "zh": "Atelier du saké ~ 17,5°"
+            "zh": "Atelier du saké ~ 17.5°"
           },
           "description": {
             "fr": "Classique japonais.",
@@ -1356,8 +1344,8 @@
             "fr": "Trio dégustation",
             "en": "Tasting trio",
             "de": "Verkostungs-Trio",
-            "it": "Trio degustazione",
-            "zh": "清酒品鉴三杯"
+            "it": "Degustazione di tre sakè",
+            "zh": "清酒三杯品鉴组合"
           },
           "description": {
             "fr": "Trois sakés sélectionnés par notre équipe.",
@@ -1439,7 +1427,7 @@
             "en": "Ryoma, amber rum",
             "de": "Ryoma, brauner Rum",
             "it": "Ryoma, rum ambrato",
-            "zh": "Ryoma，琥珀朗姆酒"
+            "zh": "Ryoma 琥珀朗姆酒"
           },
           "subgroup": { "fr": "Rhums", "en": "Rums", "de": "Rum", "it": "Rum", "zh": "朗姆酒" },
           "price": 8.5,
@@ -1452,7 +1440,7 @@
             "en": "Kiyomi, white rum",
             "de": "Kiyomi, weißer Rum",
             "it": "Kiyomi, rum bianco",
-            "zh": "Kiyomi，白朗姆酒"
+            "zh": "Kiyomi 白朗姆酒"
           },
           "subgroup": { "fr": "Rhums", "en": "Rums", "de": "Rum", "it": "Rum", "zh": "朗姆酒" },
           "price": 8.5,
@@ -1520,7 +1508,7 @@
           "key": "annee-lumiere-2023",
           "name": {
             "fr": "Année Lumière millésime 2023",
-            "en": "Année Lumière vintage 2023",
+            "en": "Année Lumière 2023",
             "de": "Année Lumière Jahrgang 2023",
             "it": "Année Lumière annata 2023",
             "zh": "Année Lumière 2023年份"
@@ -1599,9 +1587,9 @@
           "name": {
             "fr": "Japanese Coffee",
             "en": "Japanese Coffee",
-            "de": "Japanischer Kaffee",
-            "it": "Caffè giapponese",
-            "zh": "日式咖啡"
+            "de": "Japanese Coffee",
+            "it": "Japanese Coffee",
+            "zh": "Japanese Coffee（日式威士忌咖啡）"
           },
           "subgroup": { "fr": "Cafés", "en": "Coffees", "de": "Kaffee", "it": "Caffè", "zh": "咖啡" },
           "description": {
@@ -1609,7 +1597,7 @@
             "en": "Espresso, Japanese whisky and whipped cream.",
             "de": "Espresso, japanischer Whisky und Schlagsahne.",
             "it": "Espresso, whisky giapponese e panna montata.",
-            "zh": "意式浓缩咖啡、日本威士忌和鲜奶油。"
+            "zh": "意式浓缩咖啡、日本威士忌和打发鲜奶油。"
           },
           "price": 8.9,
           "legacyIds": ["item-e3480287"]
@@ -1628,7 +1616,7 @@
             "en": "Choice of genmaicha, sencha, Fleur de Geisha, citrus sencha or Grand jasmin Chun Feng.",
             "de": "Nach Wahl: Genmaicha, Sencha, Fleur de Geisha, Zitrus-Sencha oder Grand jasmin Chun Feng.",
             "it": "A scelta: genmaicha, sencha, Fleur de Geisha, sencha agli agrumi o Grand jasmin Chun Feng.",
-            "zh": "可选：玄米茶、煎茶、Fleur de Geisha、柑橘煎茶或 Grand jasmin Chun Feng。"
+            "zh": "可选：genmaïcha（玄米茶）、sencha（煎茶）、Fleur de Geisha、sencha agrumes（柑橘煎茶）或 Grand jasmin Chun Feng。"
           },
           "price": 4.5,
           "legacyIds": ["item-e3480389", "item-e3480392", "item-e3480391", "item-e3480390", "item-e3480393"]
@@ -1638,7 +1626,7 @@
           "name": { "fr": "Infusions", "en": "Herbal teas", "de": "Kräutertees", "it": "Infusi", "zh": "花草茶" },
           "description": {
             "fr": "Sélection selon disponibilités.",
-            "en": "Selection depending on availability.",
+            "en": "Selection subject to availability.",
             "de": "Auswahl je nach Verfügbarkeit.",
             "it": "Selezione secondo disponibilità.",
             "zh": "品种视供应情况而定。"

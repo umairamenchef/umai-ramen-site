@@ -31,6 +31,7 @@ import {
   pickLocale,
   toCsv,
   visibleText,
+  withoutAbv,
 } from './translation-checks.mjs';
 import { main as verifyMain } from './verify-translations.mjs';
 
@@ -126,6 +127,26 @@ test('frenchSecondaryNames: none on fr; invariant, glossed, blank and containing
   // zh: « Karaage（日式炸鸡） » contains « Karaage » -> none
   assert.deepEqual(frenchSecondaryNames(menu, 'zh'), ['Oeuf mariné entier', "Sirop à l'eau", 'Thés verts japonais']);
   assert.deepEqual(frenchSecondaryNames({ categories: [] }, 'en'), []);
+});
+
+test('frenchSecondaryNames: a kept name whose alcohol strength is written per language gives no line', () => {
+  const menu = {
+    categories: [
+      {
+        key: 'sakes',
+        section: 'drinks',
+        name: L('Sakés', 'Sake', 'Sake', 'Sakè', '清酒'),
+        items: [
+          { key: 'zaku', name: L('Zaku ~ 15,5°', 'Zaku ~ 15.5%', 'Zaku ~ 15,5 % vol', 'Zaku ~ 15,5°', 'Zaku ~ 15.5°') },
+          { key: 'fu', name: L('Fu ~ 8°', 'Fu ~ 8%', 'Fu ~ 8 % vol', 'Fu ~ 8°', 'Fu ~ 8°') },
+          { key: 'x', name: L('Saké maison ~ 15°', 'House sake ~ 15%', 'Haus-Sake ~ 15 % vol', 'Sakè della casa ~ 15°', '自制清酒 ~ 15°') },
+        ],
+      },
+    ],
+  };
+  for (const l of TRANSLATION_LOCALES) assert.deepEqual(frenchSecondaryNames(menu, l), ['Saké maison ~ 15°'], l);
+  assert.equal(withoutAbv('Atelier du saké ~ 17,5 % vol'), 'Atelier du saké');
+  assert.equal(withoutAbv('Riesling ~ Sperry'), 'Riesling ~ Sperry');
 });
 
 test('frenchSecondaryNames follows the print order of the items, categories first', () => {
@@ -456,7 +477,8 @@ test('verify-translations: every locale on <base>/<l>/menu; retries a failing fe
   const all = await verify(['--base', 'https://example.test/', '--json', mergedMenuPath()], { fetch: okFetch });
   assert.equal(all.code, 0, all.text);
   assert.deepEqual(seen, Object.keys(pages));
-  assert.deepEqual(all.lines.filter((l) => l.startsWith('OK ')).map((l) => l.split(' ').filter(Boolean)[2]), ['frNames=0', 'frNames=25', 'frNames=26', 'frNames=26', 'frNames=26']);
+  // de / it: « Japanese Coffee » is kept as printed (no FR line); zh: Japanese Coffee loses its line, Diabolo gains one
+  assert.deepEqual(all.lines.filter((l) => l.startsWith('OK ')).map((l) => l.split(' ').filter(Boolean)[2]), ['frNames=0', 'frNames=25', 'frNames=25', 'frNames=25', 'frNames=26']);
   assert.equal(all.lines.at(-1), 'VERIFY TRANSLATIONS OK locales=5');
 
   let calls = 0;

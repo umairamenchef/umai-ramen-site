@@ -24,6 +24,7 @@ import {
   ZH_CATEGORY_GLOSS,
   ZH_ITEM_GLOSS,
   formatMenuJson,
+  localizedAbv,
   mergeTranslations,
   overlaySkeleton,
   translatableFields,
@@ -149,7 +150,7 @@ function fixture() {
         section: 'drinks',
         name: L('Bières', 'Beers', 'Biere', 'Birre', '啤酒'),
         items: [
-          { key: 'asahi', name: L('Asahi ~ 5°'), subgroup: L('Pressions', 'Draught', 'Vom Fass', 'Alla spina', '生啤') },
+          { key: 'asahi', name: L('Asahi ~ 5°', 'Asahi ~ 5%', 'Asahi ~ 5 % vol'), subgroup: L('Pressions', 'Draught', 'Vom Fass', 'Alla spina', '生啤') },
           { key: 'asahi-yuzu', name: L('Asahi Yuzu'), subgroup: L('Pressions', 'Draught', 'Vom Fass', 'Alla spina', '生啤') },
         ],
       },
@@ -684,6 +685,23 @@ test('INVARIANT: Japanese names, brands and sizes identical to FR, ZH gloss exac
   assertHas((m) => (cat(m, 'spritz').description.en = '25 cl'), 'INVARIANT categories.spritz.description.en');
   assertHas((m) => (cat(m, 'udon').name.de = 'Udon-Nudeln'), 'INVARIANT categories.udon.name.de');
   assertHas((m) => (item(m, 'trio-degustation').prices[0].label.zh = '3 × 6 cl'), 'INVARIANT items.trio-degustation.prices[0].label.zh');
+  // the alcohol strength of a kept name is written per language
+  assertHas((m) => (item(m, 'asahi').name.en = 'Asahi ~ 5°'), 'INVARIANT items.asahi.name.en');
+  assertHas((m) => (item(m, 'asahi').name.de = 'Asahi ~ 5 % vol'), 'INVARIANT items.asahi.name.de');
+  assertHas((m) => (item(m, 'asahi').name.it = 'Asahi ~ 5%'), 'INVARIANT items.asahi.name.it');
+});
+
+test('localizedAbv: EN « 4.5% », DE « 4,5 % vol » (no-break spaces), ZH decimal point, FR and IT unchanged', () => {
+  assert.equal(localizedAbv('Coedo IPA ~ 4,5°', 'en'), 'Coedo IPA ~ 4.5%');
+  assert.equal(localizedAbv('Coedo IPA ~ 4,5°', 'de'), 'Coedo IPA ~ 4,5 % vol');
+  assert.equal(localizedAbv('Coedo IPA ~ 4,5°', 'zh'), 'Coedo IPA ~ 4.5°');
+  assert.equal(localizedAbv('Coedo IPA ~ 4,5°', 'it'), 'Coedo IPA ~ 4,5°');
+  assert.equal(localizedAbv('Coedo IPA ~ 4,5°', 'fr'), 'Coedo IPA ~ 4,5°');
+  assert.equal(localizedAbv('Fu ~ 8°', 'en'), 'Fu ~ 8%');
+  assert.equal(localizedAbv('Fu ~ 8°', 'zh'), 'Fu ~ 8°');
+  // only a trailing strength: other names are returned as they are
+  assert.equal(localizedAbv('Riesling ~ Sperry', 'en'), 'Riesling ~ Sperry');
+  assert.equal(localizedAbv('Karaage', 'de'), 'Karaage');
 });
 
 test('BRAND: a brand of the FR text is kept verbatim, never glued to a Chinese character', () => {
@@ -832,7 +850,10 @@ test('constants: invariant names (51 items, 6 categories) exist in the menu, gol
   assert.equal(ZH_ITEM_GLOSS.karaage, '日式炸鸡');
   assert.equal(ZH_ITEM_GLOSS.gyozas, '煎饺');
   assert.equal(ZH_ITEM_GLOSS.takoyaki, '章鱼小丸子');
-  assert.equal(ZH_ITEM_GLOSS.edamame, '盐水毛豆');
+  assert.equal(ZH_ITEM_GLOSS.edamame, '毛豆');
+  assert.equal(ZH_ITEM_GLOSS['yasai-ramen'], '蔬菜拉面');
+  assert.equal(ZH_ITEM_GLOSS['japanese-coffee'], '日式威士忌咖啡');
+  assert.ok(!Object.hasOwn(ZH_ITEM_GLOSS, 'diabolo'), 'Diabolo is translated in ZH, not kept');
   assert.equal(ZH_ITEM_GLOSS['tantan-ramen'], '担担拉面');
   assert.equal(ZH_ITEM_GLOSS['miso-ramen'], '味噌拉面');
   assert.equal(ZH_ITEM_GLOSS.highball, '嗨棒');

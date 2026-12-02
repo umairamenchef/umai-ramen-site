@@ -50,7 +50,7 @@
   },
   "menu": {
     "title": "Our Menu",
-    "subtitle": "Dishes prepared with passion, fresh and local ingredients",
+    "subtitle": "Dishes made with passion using fresh, local ingredients",
     "extrasTitle": "Extras",
     "formulesTitle": "Our Set Menus",
     "eazeeLinkCta": "View the full menu",
@@ -60,7 +60,7 @@
     "priceOnRequest": "Price on request",
     "badge": {
       "bestseller": "Our best-seller",
-      "vegetarianOption": "Vegetarian version available"
+      "vegetarianOption": "Vegetarian option available"
     },
     "diet": {
       "vegetarian": "V",

@@ -78,11 +78,16 @@ export function pickLocale(field: LocaleField | null | undefined, locale: string
 const comparable = (text: string): string =>
   text.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
 
+/** « Asahi ~ 5° » -> « Asahi »: the alcohol strength, written per language (« ~ 5% », « ~ 5 % vol », « ~ 15.5° »). */
+const withoutAbv = (text: string): string =>
+  text.replace(/\s*~\s*\d+(?:[.,]\d+)?\s*(?:°|%(?:\s*vol)?)$/, '');
+
 /**
  * UI-01: the French name shown under the translated name on the EN/DE/IT/ZH menus
  * (what the guest says or shows to the server). null on /fr, when the translation is
  * missing (the French name already is the primary text), or when the primary text
- * already contains the French name (Japanese names identical in every language).
+ * already contains the French name (Japanese names identical in every language; the
+ * alcohol strength is left out, so « Asahi ~ 5% » needs no « Asahi ~ 5° » underneath).
  */
 export function secondaryFrenchName(
   name: LocaleField | null | undefined,
@@ -92,7 +97,7 @@ export function secondaryFrenchName(
   const fr = typeof name.fr === 'string' ? name.fr.trim() : '';
   if (fr === '') return null;
   const primary = pickLocale(name, locale);
-  return comparable(primary).includes(comparable(fr)) ? null : fr;
+  return comparable(withoutAbv(primary)).includes(comparable(withoutAbv(fr))) ? null : fr;
 }
 
 /** « 5,50 € », with a non-breaking space so the euro sign never wraps alone on mobile. */

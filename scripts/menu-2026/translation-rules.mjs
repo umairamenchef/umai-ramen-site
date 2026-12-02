@@ -67,9 +67,9 @@ export const ZH_ITEM_GLOSS = {
   karaage: '日式炸鸡',
   gyozas: '煎饺',
   takoyaki: '章鱼小丸子',
-  edamame: '盐水毛豆',
+  edamame: '毛豆',
   'tantan-ramen': '担担拉面',
-  'yasai-ramen': '素食担担拉面',
+  'yasai-ramen': '蔬菜拉面',
   'tantan-mazesoba': '担担拌面',
   'tantan-tsukemen': '担担蘸面',
   'yuzu-ramen': '柚子拉面',
@@ -88,12 +88,12 @@ export const ZH_ITEM_GLOSS = {
   highball: '嗨棒',
   'ginger-highball': '姜汁嗨棒',
   ramune: '波子汽水',
-  diabolo: '果味汽水',
   'riesling-alsace-sperry': '阿尔萨斯雷司令',
   'chardonnay-naturalys': '霞多丽',
+  'japanese-coffee': '日式威士忌咖啡',
 };
 
-/** The 51 item names that stay as printed (en = de = it = fr; zh = fr or fr（gloss）). */
+/** The 51 item names that stay as printed (en = de = it = fr; zh = fr or fr（gloss）; alcohol strength: localizedAbv). */
 export const INVARIANT_ITEM_NAMES = new Set([...INVARIANT_NAMES_NO_GLOSS, ...Object.keys(ZH_ITEM_GLOSS)]);
 
 /** Category names kept as printed, with their ZH gloss. */
@@ -180,7 +180,7 @@ export const GLOSSARY = [
   { fr: /pak-cho[iï]/i, en: ['bok choy'], de: ['pak choi'], it: ['pak choi'], zh: ['小白菜'], source: 'CONTEXT' },
   { fr: /\bdaikon\b/i, en: ['daikon'], de: ['daikon'], it: ['daikon'], zh: ['白萝卜'], source: 'CONTEXT' },
   { fr: /c[ée]bette/i, en: ['spring onion'], de: ['frühlingszwiebel'], it: ['cipollott'], zh: ['葱花'], source: 'CONTEXT' },
-  { fr: /(œ|oe)uf mariné/i, en: ['marinated egg'], de: ['mariniertes ei'], it: ['uovo marinato'], zh: ['溏心蛋'], source: 'CONTEXT' },
+  { fr: /(œ|oe)uf mariné/i, en: ['marinated egg'], de: ['mariniertes ei', 'marinierten ei'], it: ['uovo marinato'], zh: ['溏心蛋'], source: 'CONTEXT' },
   { fr: /(œ|oe)uf onsen/i, en: ['onsen egg'], de: ['onsen-ei'], it: ['uovo onsen'], zh: ['温泉蛋'], source: 'CONTEXT' },
   { fr: /\bchashu\b/i, en: ['chashu'], de: ['chashu'], it: ['chashu'], zh: ['叉烧'], source: 'CONTEXT' },
   { fr: /tofu teriyaki/i, en: ['teriyaki tofu'], de: ['teriyaki-tofu'], it: ['tofu teriyaki'], zh: ['照烧豆腐'], source: 'CONTEXT' },
@@ -462,7 +462,23 @@ const NOT_SIMPLIFIED_SET = new Set([...NOT_SIMPLIFIED]);
 const BRAND_RES = BRANDS.map((b) => [b, new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(b)}(?![\\p{L}\\p{N}])`, 'u')]);
 const JP_TERM_RES = JP_TERMS.map((t) => [t, new RegExp(`(?<![a-z])${escapeRe(t)}`)]);
 const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-const numbersOf = (s) => (s.match(/\d+(?:[.,]\d+)?/g) ?? []).sort().join('|');
+const numbersOf = (s) => (s.match(/\d+(?:[.,]\d+)?/g) ?? []).map((n) => n.replace(',', '.')).sort().join('|');
+
+/**
+ * Alcohol strength at the end of a kept name (« Coedo IPA ~ 4,5° »), written the way each language writes it:
+ * EN « ~ 4.5% », DE « ~ 4,5 % vol » (no-break spaces), ZH « ~ 4.5° » (decimal point); FR and IT keep « ~ 4,5° ».
+ */
+const ABV_SUFFIX = / ~ (\d+(?:,\d+)?)°$/;
+export function localizedAbv(name, locale) {
+  const m = name.match(ABV_SUFFIX);
+  if (!m) return name;
+  const base = name.slice(0, m.index);
+  const dot = m[1].replace(',', '.');
+  if (locale === 'en') return `${base} ~ ${dot}%`;
+  if (locale === 'de') return `${base} ~ ${m[1]}\u00a0%\u00a0vol`;
+  if (locale === 'zh') return `${base} ~ ${dot}°`;
+  return name;
+}
 
 /** The invariant form of a field: { other, zh, noGloss } or null when the field is translated. */
 function invariantOf(f) {
@@ -512,7 +528,7 @@ export function validateTranslations(menu, { section } = {}) {
 
       // INVARIANT
       if (invariant) {
-        const expected = l === 'zh' ? invariant.zh : invariant.other;
+        const expected = localizedAbv(l === 'zh' ? invariant.zh : invariant.other, l);
         if (v !== expected) errors.push(`INVARIANT ${at} must be ${q(expected)} (got ${q(v)})`);
       }
 

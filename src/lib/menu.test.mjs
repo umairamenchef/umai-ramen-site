@@ -362,6 +362,14 @@ test('secondaryFrenchName: a real translation shows the French name, trimmed', (
   assert.equal(secondaryFrenchName({ fr: '  Karaage ', zh: '日式炸鸡块' }, 'zh'), 'Karaage');
 });
 
+test('secondaryFrenchName: the alcohol strength written per language is not a different name', () => {
+  assert.equal(secondaryFrenchName({ fr: 'Asahi ~ 5°', en: 'Asahi ~ 5%' }, 'en'), null);
+  assert.equal(secondaryFrenchName({ fr: 'Coedo IPA ~ 4,5°', de: `Coedo IPA ~ 4,5${NBSP}%${NBSP}vol` }, 'de'), null);
+  assert.equal(secondaryFrenchName({ fr: 'Zaku ~ 15,5°', zh: 'Zaku ~ 15.5°' }, 'zh'), null);
+  // a translated name still shows the French one, strength included
+  assert.equal(secondaryFrenchName({ fr: 'Saké maison ~ 15°', en: 'House sake ~ 15%' }, 'en'), 'Saké maison ~ 15°');
+});
+
 test('secondaryFrenchName: a translation that is only part of the French name still shows it', () => {
   // « Gyoza » does not contain « Gyozas »: the French spelling is what the server reads
   assert.equal(secondaryFrenchName({ fr: 'Gyozas', en: 'Gyoza' }, 'en'), 'Gyozas');

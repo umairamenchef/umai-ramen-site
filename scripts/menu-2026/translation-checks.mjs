@@ -24,6 +24,9 @@ const isNonBlank = (v) => typeof v === 'string' && v.trim() !== '';
 /** NFC, lowercase, collapsed whitespace: how the site decides whether a name « already contains » the French name. */
 export const comparable = (text) => String(text).normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
 
+/** « Asahi ~ 5° » -> « Asahi »: the alcohol strength, written per language (« ~ 5% », « ~ 5 % vol », « ~ 15.5° »). */
+export const withoutAbv = (text) => String(text).replace(/\s*~\s*\d+(?:[.,]\d+)?\s*(?:°|%(?:\s*vol)?)$/, '');
+
 /** The locale's text when it is a non-blank string, else the French text, else ''. */
 export function pickLocale(field, locale) {
   if (!field) return '';
@@ -34,8 +37,8 @@ export function pickLocale(field, locale) {
 
 /**
  * The French names the page must show as secondary « FR » lines, in print order: for every item, null on 'fr', null
- * when the French name is empty, null when the primary (translated, else French) name already contains it,
- * otherwise the trimmed French name.
+ * when the French name is empty, null when the primary (translated, else French) name already contains it (both
+ * compared without their alcohol strength: « Asahi ~ 5% » contains « Asahi ~ 5° »), otherwise the trimmed French name.
  * Mirror of src/lib/menu.ts secondaryFrenchName (Phase 13-02); Plan 14-03 cross-checks both on the real data.
  */
 export function frenchSecondaryNames(menu, locale) {
@@ -46,7 +49,7 @@ export function frenchSecondaryNames(menu, locale) {
       const name = item?.name;
       const fr = typeof name?.fr === 'string' ? name.fr.trim() : '';
       if (fr === '') continue;
-      if (comparable(pickLocale(name, locale)).includes(comparable(fr))) continue;
+      if (comparable(withoutAbv(pickLocale(name, locale))).includes(comparable(withoutAbv(fr)))) continue;
       names.push(fr);
     }
   }

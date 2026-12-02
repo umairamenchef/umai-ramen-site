@@ -20,7 +20,7 @@
     "sectionDrinks": "饮品",
     "priceOnRequest": "价格请咨询店员",
     "badge": {
-      "bestseller": "人气招牌",
+      "bestseller": "本店热销",
       "vegetarianOption": "可提供素食版本"
     },
     "diet": {
@@ -66,7 +66,7 @@
   "meta": {
     "menu": {
       "title": "菜单 | Umaï Ramen 斯特拉斯堡",
-      "description": "浏览 Umaï Ramen 的菜单：从汤底到面条全部自制的拉面和拌面（Mazesoba），以及小吃、甜点和饮品。选用新鲜的本地食材，每日现做。"
+      "description": "浏览 Umaï Ramen 的菜单：从汤底到面条全部自制的拉面和 Mazesoba（日式拌面），以及小吃、甜点和饮品。选用新鲜的本地食材，每日现做。"
     }
   }
 }

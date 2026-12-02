@@ -50,7 +50,7 @@
   },
   "menu": {
     "title": "Unsere Speisekarte",
-    "subtitle": "Gerichte mit Leidenschaft zubereitet, frische und lokale Zutaten",
+    "subtitle": "Wir kochen mit Leidenschaft und verwenden frische Zutaten aus der Region.",
     "extrasTitle": "Extras",
     "formulesTitle": "Unsere Menüs",
     "eazeeLinkCta": "Vollständige Karte ansehen",
@@ -72,7 +72,7 @@
       "pcs": "{count} Stk.",
       "scoop": "{count, plural, one {# Kugel} other {# Kugeln}}"
     },
-    "intro": "Genießen Sie unsere handgemachten Ramen, hausgemacht von der Brühe bis zu den Weizennudeln (Hähnchen aus dem Elsass und Mehl aus der Mühle von Sarralbe).",
+    "intro": "Genießen Sie unsere handwerklich hergestellten Ramen: Von der Brühe bis zu den Weizennudeln ist alles hausgemacht (Hähnchen aus dem Elsass, Mehl aus der Mühle von Sarralbe).",
     "allergens": "Eine Liste der Allergene ist auf Anfrage erhältlich.",
     "serviceIncluded": "Bedienung inbegriffen",
     "languageSwitcherLabel": "Sprache der Speisekarte",
@@ -122,7 +122,7 @@
     "subtitle": "Entdecken Sie die Atmosphäre und die Gerichte von UMAI Ramen"
   },
   "consent": {
-    "message": "Diese Website verwendet Cookies zur Besuchermessung.",
+    "message": "Diese Website verwendet Cookies zur Reichweitenmessung.",
     "moreInfo": "Mehr erfahren",
     "accept": "Akzeptieren",
     "reject": "Ablehnen"
@@ -270,7 +270,7 @@
   "orderModal": {
     "title": "Wie möchten Sie bestellen?",
     "delivery": "Lieferung",
-    "deliveryDesc": "Nach Hause über Uber Eats",
+    "deliveryDesc": "Lieferung nach Hause über Uber Eats",
     "takeaway": "Zum Mitnehmen",
     "takeawayDesc": "Online bestellen & bezahlen",
     "close": "Schließen"

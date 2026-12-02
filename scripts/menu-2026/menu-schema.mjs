@@ -269,9 +269,10 @@ export function validateMenu(json) {
   }
 
   // (f) web strings: nothing under categories may carry a print placeholder, the Asashi typo or a dotted degree
+  //     (except the zh values: Chinese writes a decimal point, « Zaku ~ 15.5° », see translation-rules.mjs localizedAbv)
   walkStrings(json.categories, 'categories', (path, s) => {
     if (/Asashi/.test(s)) errors.push(`${path}: contains the print typo « Asashi » (use « Asahi »)`);
-    if (/\d\.\d+\s*°/.test(s)) errors.push(`${path}: dotted degree ${JSON.stringify(s)} (use a French decimal comma, e.g. 15,5°)`);
+    if (!path.endsWith('.zh') && /\d\.\d+\s*°/.test(s)) errors.push(`${path}: dotted degree ${JSON.stringify(s)} (use a French decimal comma, e.g. 15,5°)`);
   });
 
   // ── (a) categories: keys, order, sections ───────────────────────────────
