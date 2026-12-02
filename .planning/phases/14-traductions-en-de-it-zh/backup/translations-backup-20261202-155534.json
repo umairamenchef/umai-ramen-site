@@ -1,0 +1,3549 @@
+{
+  "exportedAt": "2026-12-02T15:55:34.957Z",
+  "projectId": "c7twe801",
+  "dataset": "production",
+  "perspective": "raw",
+  "counts": {
+    "menuCategory": 20,
+    "menuItem": 77,
+    "drafts": 0
+  },
+  "documents": [
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-bieres",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Biere",
+        "en": "Beers",
+        "fr": "Bières",
+        "it": "Birre",
+        "zh": "啤酒"
+      },
+      "nameJp": "ビール",
+      "order": 90,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "bieres"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-cafes-thes",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Kaffee & Tee",
+        "en": "Coffee & Tea",
+        "fr": "Cafés & Thés",
+        "it": "Caffè e tè",
+        "zh": "咖啡与茶"
+      },
+      "nameJp": "コーヒー・お茶",
+      "order": 200,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "cafes-thes"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-cocktails-sans-alcool",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Alkoholfreie Cocktails",
+        "en": "Alcohol-free cocktails",
+        "fr": "Cocktails sans alcool",
+        "it": "Cocktail analcolici",
+        "zh": "无酒精鸡尾酒"
+      },
+      "nameJp": "ノンアルコールカクテル",
+      "order": 130,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "cocktails-sans-alcool"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-cocktails-signature",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "20cl",
+        "en": "20cl",
+        "fr": "20cl",
+        "it": "20cl",
+        "zh": "20cl"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Signature-Cocktails",
+        "en": "Signature cocktails",
+        "fr": "Cocktails signature",
+        "it": "Cocktail signature",
+        "zh": "招牌鸡尾酒"
+      },
+      "nameJp": "カクテル",
+      "order": 120,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "cocktails-signature"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-desserts",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Desserts",
+        "en": "Desserts",
+        "fr": "Desserts",
+        "it": "Dessert",
+        "zh": "甜点"
+      },
+      "nameJp": "デザート",
+      "order": 80,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "desserts-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-eaux-minerales",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Mineralwasser",
+        "en": "Mineral water",
+        "fr": "Eaux minérales",
+        "it": "Acque minerali",
+        "zh": "矿泉水"
+      },
+      "nameJp": "ミネラルウォーター",
+      "order": 160,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "eaux-minerales"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-entrees",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Vorspeisen",
+        "en": "Starters",
+        "fr": "Entrées",
+        "it": "Antipasti",
+        "zh": "小吃"
+      },
+      "nameJp": "前菜",
+      "order": 10,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "entrees-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-extras",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Ergänzen Sie Ihre Schüssel mit unseren Extras.",
+        "en": "Top up your bowl with our extras.",
+        "fr": "Complétez votre bol avec nos extras.",
+        "it": "Completa la tua ciotola con i nostri extra.",
+        "zh": "可为您的面碗加料。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Extras",
+        "en": "Extras",
+        "fr": "Extras",
+        "it": "Extra",
+        "zh": "加料"
+      },
+      "nameJp": "追加トッピング",
+      "order": 70,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "extras"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-highball",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "30cl",
+        "en": "30cl",
+        "fr": "30cl",
+        "it": "30cl",
+        "zh": "30cl"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Highball",
+        "en": "Highball",
+        "fr": "Highball",
+        "it": "Highball",
+        "zh": "Highball（嗨棒）"
+      },
+      "nameJp": "ハイボール",
+      "order": 110,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "highball"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-mazesoba",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Nudeln zum Mischen, ohne Brühe.",
+        "en": "Noodles to mix, without broth.",
+        "fr": "Nouilles à mélanger, sans bouillon.",
+        "it": "Noodles da mescolare, senza brodo.",
+        "zh": "无汤拌面，拌匀后享用。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Mazesoba",
+        "en": "Mazesoba",
+        "fr": "Mazesoba",
+        "it": "Mazesoba",
+        "zh": "Mazesoba（日式拌面）"
+      },
+      "nameJp": "まぜそば",
+      "order": 40,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "mazesoba-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-menu-enfant",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Für Kinder unter 10 Jahren.",
+        "en": "For children under 10.",
+        "fr": "Pour les enfants de moins de 10 ans.",
+        "it": "Per bambini sotto i 10 anni.",
+        "zh": "适合10岁以下儿童。"
+      },
+      "footnote": {
+        "_type": "localeText",
+        "de": "Inklusive: ein Sirup mit Wasser und eine Eiskugel nach Wahl.",
+        "en": "Includes a syrup with water and a scoop of ice cream of your choice.",
+        "fr": "Inclus : un sirop à l'eau et une boule de glace au choix.",
+        "it": "Incluso: uno sciroppo con acqua e una pallina di gelato a scelta.",
+        "zh": "含一杯果味糖浆水和一个自选口味冰淇淋球。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Kindermenü",
+        "en": "Kids' menu",
+        "fr": "Menu enfant",
+        "it": "Menù bambini",
+        "zh": "儿童餐"
+      },
+      "nameJp": "お子様メニュー",
+      "order": 60,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "menu-enfant-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Nudeln in Brühe.",
+        "en": "Noodles in broth.",
+        "fr": "Nouilles en bouillon.",
+        "it": "Noodles in brodo.",
+        "zh": "带汤的面条。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Ramen",
+        "en": "Ramen",
+        "fr": "Ramen",
+        "it": "Ramen",
+        "zh": "Ramen（拉面）"
+      },
+      "nameJp": "ラーメン",
+      "order": 30,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-sakes-japonais",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Ausschank zu 10cl, außer Verkostungs-Trio.",
+        "en": "Served in 10cl glasses, except the tasting trio.",
+        "fr": "Service de 10cl, sauf trio.",
+        "it": "Servito da 10cl, tranne il trio degustazione.",
+        "zh": "每杯10cl（品鉴三杯除外）。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Japanischer Sake",
+        "en": "Japanese sake",
+        "fr": "Sakés japonais",
+        "it": "Sakè giapponesi",
+        "zh": "日本清酒"
+      },
+      "nameJp": "日本酒",
+      "order": 170,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "sakes-japonais"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-softs",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Softdrinks",
+        "en": "Soft drinks",
+        "fr": "Softs",
+        "it": "Bibite",
+        "zh": "软饮"
+      },
+      "nameJp": "ソフトドリンク",
+      "order": 150,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "softs-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-spritz",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "25cl",
+        "en": "25cl",
+        "fr": "25cl",
+        "it": "25cl",
+        "zh": "25cl"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Spritz",
+        "en": "Spritz",
+        "fr": "Spritz",
+        "it": "Spritz",
+        "zh": "Spritz（气泡鸡尾酒）"
+      },
+      "nameJp": "スプリッツァー",
+      "order": 100,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "spritz"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-tantan-umai",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Unsere Spezialitäten mit weißem Sesam.",
+        "en": "Our specialities made with white sesame.",
+        "fr": "Nos spécialités à base de sésame blanc.",
+        "it": "Le nostre specialità a base di sesamo bianco.",
+        "zh": "本店以白芝麻为基础的招牌料理。"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Tantan Umaï",
+        "en": "Tantan Umaï",
+        "fr": "Tantan Umaï",
+        "it": "Tantan Umaï",
+        "zh": "Tantan Umaï（担担面）"
+      },
+      "nameJp": "担々麺",
+      "order": 20,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "tantan-umai"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-thes-glaces",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Eistees",
+        "en": "Iced teas",
+        "fr": "Thés glacés",
+        "it": "Tè freddi",
+        "zh": "冰茶"
+      },
+      "nameJp": "アイスティー",
+      "order": 140,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "thes-glaces-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-udon",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "Nur mittags",
+        "en": "Lunchtime only",
+        "fr": "Le midi seulement",
+        "it": "Solo a pranzo",
+        "zh": "仅限午餐"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Udon",
+        "en": "Udon",
+        "fr": "Udon",
+        "it": "Udon",
+        "zh": "Udon（乌冬面）"
+      },
+      "nameJp": "うどん",
+      "order": 50,
+      "section": "food",
+      "slug": {
+        "_type": "slug",
+        "current": "udon-2026"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-vins",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "name": {
+        "_type": "localeString",
+        "de": "Weine",
+        "en": "Wines",
+        "fr": "Vins",
+        "it": "Vini",
+        "zh": "葡萄酒"
+      },
+      "nameJp": "ワイン",
+      "order": 190,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "vins"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-cat-whiskies-rhums",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuCategory",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "description": {
+        "_type": "localeText",
+        "de": "4cl",
+        "en": "4cl",
+        "fr": "4cl",
+        "it": "4cl",
+        "zh": "4cl"
+      },
+      "name": {
+        "_type": "localeString",
+        "de": "Whiskys & Rum",
+        "en": "Whiskies & Rums",
+        "fr": "Whiskies & Rhums",
+        "it": "Whisky e rum",
+        "zh": "威士忌与朗姆酒"
+      },
+      "nameJp": "ウイスキー＆ラム",
+      "order": 180,
+      "section": "drinks",
+      "slug": {
+        "_type": "slug",
+        "current": "whiskies-rhums"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-annee-lumiere-2023",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-vins",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Domaine Le Clos des Lumières",
+        "en": "Domaine Le Clos des Lumières",
+        "fr": "Domaine Le Clos des Lumières",
+        "it": "Domaine Le Clos des Lumières",
+        "zh": "Domaine Le Clos des Lumières"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Année Lumière Jahrgang 2023",
+        "en": "Année Lumière vintage 2023",
+        "fr": "Année Lumière millésime 2023",
+        "it": "Année Lumière annata 2023",
+        "zh": "Année Lumière 2023年份"
+      },
+      "order": 30,
+      "priceOnRequest": true,
+      "slug": {
+        "_type": "slug",
+        "current": "annee-lumiere-2023"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Rotweine",
+        "en": "Red wines",
+        "fr": "Vins rouges",
+        "it": "Vini rossi",
+        "zh": "红葡萄酒"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-asahi",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-bieres",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Asahi ~ 5°",
+        "en": "Asahi ~ 5°",
+        "fr": "Asahi ~ 5°",
+        "it": "Asahi ~ 5°",
+        "zh": "Asahi ~ 5°"
+      },
+      "order": 10,
+      "price": 4.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.9,
+          "quantity": 25,
+          "unit": "cl"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 7.5,
+          "quantity": 50,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "asahi"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Vom Fass",
+        "en": "Draught",
+        "fr": "Pressions",
+        "it": "Alla spina",
+        "zh": "生啤"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-asahi-sake",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-bieres",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Asahi Saké",
+        "en": "Asahi Saké",
+        "fr": "Asahi Saké",
+        "it": "Asahi Saké",
+        "zh": "Asahi Saké"
+      },
+      "order": 30,
+      "price": 5.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.5,
+          "quantity": 25,
+          "unit": "cl"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 8.5,
+          "quantity": 50,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "asahi-sake"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Vom Fass",
+        "en": "Draught",
+        "fr": "Pressions",
+        "it": "Alla spina",
+        "zh": "生啤"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-asahi-super-dry",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-bieres",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Asahi Super Dry ~ 5°",
+        "en": "Asahi Super Dry ~ 5°",
+        "fr": "Asahi Super Dry ~ 5°",
+        "it": "Asahi Super Dry ~ 5°",
+        "zh": "Asahi Super Dry ~ 5°"
+      },
+      "order": 40,
+      "price": 5.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.9,
+          "quantity": 33,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "asahi-super-dry"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Flaschen",
+        "en": "Bottles",
+        "fr": "Bouteilles",
+        "it": "In bottiglia",
+        "zh": "瓶装"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-asahi-yuzu",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-bieres",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Asahi Yuzu",
+        "en": "Asahi Yuzu",
+        "fr": "Asahi Yuzu",
+        "it": "Asahi Yuzu",
+        "zh": "Asahi Yuzu"
+      },
+      "order": 20,
+      "price": 5.4,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.4,
+          "quantity": 25,
+          "unit": "cl"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 8.4,
+          "quantity": 50,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "asahi-yuzu"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Vom Fass",
+        "en": "Draught",
+        "fr": "Pressions",
+        "it": "Alla spina",
+        "zh": "生啤"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-atelier-du-sake",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Ein japanischer Klassiker.",
+        "en": "A Japanese classic.",
+        "fr": "Classique japonais.",
+        "it": "Un classico giapponese.",
+        "zh": "经典日本清酒。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Atelier du saké ~ 17,5°",
+        "en": "Atelier du saké ~ 17,5°",
+        "fr": "Atelier du saké ~ 17,5°",
+        "it": "Atelier du saké ~ 17,5°",
+        "zh": "Atelier du saké ~ 17,5°"
+      },
+      "order": 60,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "atelier-du-sake"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-boule-de-glace",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-desserts",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Matcha, Yuzu, Schwarzer Sesam, Mango, Kokos, Vanille, Himbeere, Erdbeere, Pfirsich, Milchschokolade.",
+        "en": "Matcha, Yuzu, Black sesame, Mango, Coconut, Vanilla, Raspberry, Strawberry, Peach, Milk chocolate.",
+        "fr": "Matcha, Yuzu, Sésame noir, Mangue, Coco, Vanille, Framboise, Fraise, Pêche, Chocolat au lait.",
+        "it": "Matcha, Yuzu, Sesamo nero, Mango, Cocco, Vaniglia, Lampone, Fragola, Pesca, Cioccolato al latte.",
+        "zh": "抹茶、柚子、黑芝麻、芒果、椰子、香草、覆盆子、草莓、蜜桃、牛奶巧克力。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Eiskugel nach Wahl",
+        "en": "Scoop of ice cream of your choice",
+        "fr": "Boule de glace au choix",
+        "it": "Pallina di gelato a scelta",
+        "zh": "自选口味冰淇淋球"
+      },
+      "order": 50,
+      "price": 3,
+      "slug": {
+        "_type": "slug",
+        "current": "boule-de-glace"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-cafe-au-lait",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Milchkaffee",
+        "en": "Coffee with milk",
+        "fr": "Café au lait",
+        "it": "Caffè latte",
+        "zh": "牛奶咖啡"
+      },
+      "order": 30,
+      "price": 3.2,
+      "slug": {
+        "_type": "slug",
+        "current": "cafe-au-lait"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Kaffee",
+        "en": "Coffees",
+        "fr": "Cafés",
+        "it": "Caffè",
+        "zh": "咖啡"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-cafe-expresso",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Espresso",
+        "en": "Espresso",
+        "fr": "Café expresso",
+        "it": "Caffè espresso",
+        "zh": "意式浓缩咖啡"
+      },
+      "order": 10,
+      "price": 2.4,
+      "slug": {
+        "_type": "slug",
+        "current": "cafe-expresso"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Kaffee",
+        "en": "Coffees",
+        "fr": "Cafés",
+        "it": "Caffè",
+        "zh": "咖啡"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-cafe-the-gourmand",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-desserts",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Mini-Financier mit Matcha, exotisches Macaron, Mochi mit schwarzem Sesam und eine Eiskugel",
+        "en": "Mini matcha financier, exotic macaron, black sesame mochi and a scoop of ice cream",
+        "fr": "Mini financier matcha, macaron exotique, mochi sésame noir et une boule de glace",
+        "it": "Mini financier al matcha, macaron esotico, mochi al sesamo nero e una pallina di gelato",
+        "zh": "迷你抹茶费南雪、异国风味马卡龙、黑芝麻麻糬和一个冰淇淋球"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Kaffee oder Tee mit Mini-Desserts",
+        "en": "Coffee or tea with mini desserts",
+        "fr": "Café ou thé gourmand",
+        "it": "Caffè o tè con mini dessert",
+        "zh": "咖啡或茶配迷你甜点"
+      },
+      "order": 10,
+      "price": 9.9,
+      "slug": {
+        "_type": "slug",
+        "current": "cafe-the-gourmand"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-chardonnay-naturalys",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-vins",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Gérard Bertrand",
+        "en": "Gérard Bertrand",
+        "fr": "Gérard Bertrand",
+        "it": "Gérard Bertrand",
+        "zh": "Gérard Bertrand"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Chardonnay Naturalys",
+        "en": "Chardonnay Naturalys",
+        "fr": "Chardonnay Naturalys",
+        "it": "Chardonnay Naturalys",
+        "zh": "Chardonnay Naturalys（霞多丽）"
+      },
+      "order": 20,
+      "price": 5.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.5,
+          "quantity": 12,
+          "unit": "cl"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 24,
+          "quantity": 75,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "chardonnay-naturalys"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Weißweine",
+        "en": "White wines",
+        "fr": "Vins blancs",
+        "it": "Vini bianchi",
+        "zh": "白葡萄酒"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-chashu-mazesoba",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-mazesoba",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Teriyaki-Schweinefleisch in Stücken, Frühlingszwiebel, Rettich (Daikon), Nori und Onsen-Ei.",
+        "en": "Teriyaki pork pieces, spring onion, daikon (radish), nori and onsen egg (slow-cooked).",
+        "fr": "Morceaux de porc teriyaki, cébette, daikon, nori et œuf onsen.",
+        "it": "Bocconcini di maiale teriyaki, cipollotto, daikon, alga nori e uovo onsen.",
+        "zh": "照烧猪肉块、葱花、白萝卜、海苔和温泉蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Chashu Mazesoba",
+        "en": "Chashu Mazesoba",
+        "fr": "Chashu Mazesoba",
+        "it": "Chashu Mazesoba",
+        "zh": "Chashu Mazesoba（叉烧拌面）"
+      },
+      "order": 20,
+      "price": 15.5,
+      "slug": {
+        "_type": "slug",
+        "current": "chashu-mazesoba"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-chashu-porc",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-extras",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Schweine-Chashu",
+        "en": "Pork chashu",
+        "fr": "Chashu de porc",
+        "it": "Chashu di maiale",
+        "zh": "猪肉叉烧"
+      },
+      "order": 30,
+      "price": 3.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 3.9,
+          "quantity": 2,
+          "unit": "pcs"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "chashu-porc"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-chashu-poulet",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-extras",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Hähnchen-Chashu",
+        "en": "Chicken chashu",
+        "fr": "Chashu de poulet",
+        "it": "Chashu di pollo",
+        "zh": "鸡肉叉烧"
+      },
+      "order": 40,
+      "price": 3.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 3.5,
+          "quantity": 3,
+          "unit": "pcs"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "chashu-poulet"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-coca-cola",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-softs",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Coca-Cola / Coca-Cola Zéro",
+        "en": "Coca-Cola / Coca-Cola Zéro",
+        "fr": "Coca-Cola / Coca-Cola Zéro",
+        "it": "Coca-Cola / Coca-Cola Zéro",
+        "zh": "Coca-Cola / Coca-Cola Zéro"
+      },
+      "order": 20,
+      "price": 3.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 3.5,
+          "quantity": 33,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "coca-cola"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-coedo-ipa",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-bieres",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Coedo IPA ~ 4,5°",
+        "en": "Coedo IPA ~ 4,5°",
+        "fr": "Coedo IPA ~ 4,5°",
+        "it": "Coedo IPA ~ 4,5°",
+        "zh": "Coedo IPA ~ 4,5°"
+      },
+      "order": 50,
+      "price": 6.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 6.9,
+          "quantity": 33,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "coedo-ipa"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Flaschen",
+        "en": "Bottles",
+        "fr": "Bouteilles",
+        "it": "In bottiglia",
+        "zh": "瓶装"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-diabolo",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-softs",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Limonade mit Sirup: Grenadine, Erdbeere, Zitrone, Pfirsich, Litschi, Passionsfrucht oder Rose.",
+        "en": "Lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+        "fr": "grenadine, fraise, citron, pêche, litchi, passion ou rose.",
+        "it": "Limonata con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+        "zh": "柠檬汽水加糖浆：红石榴、草莓、柠檬、蜜桃、荔枝、百香果或玫瑰。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Diabolo",
+        "en": "Diabolo",
+        "fr": "Diabolo",
+        "it": "Diabolo",
+        "zh": "Diabolo（果味汽水）"
+      },
+      "order": 40,
+      "price": 3.5,
+      "slug": {
+        "_type": "slug",
+        "current": "diabolo"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-double-expresso",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Doppelter Espresso",
+        "en": "Double espresso",
+        "fr": "Double expresso",
+        "it": "Doppio espresso",
+        "zh": "双份意式浓缩咖啡"
+      },
+      "order": 20,
+      "price": 3.6,
+      "slug": {
+        "_type": "slug",
+        "current": "double-expresso"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Kaffee",
+        "en": "Coffees",
+        "fr": "Cafés",
+        "it": "Caffè",
+        "zh": "咖啡"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-duo-mochis-glaces",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-desserts",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Sakura & Passionsfrucht.",
+        "en": "Sakura & passion fruit.",
+        "fr": "Sakura & fruit de la passion.",
+        "it": "Sakura & frutto della passione.",
+        "zh": "樱花味与百香果味。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Mochi-Eis-Duo",
+        "en": "Duo of mochi ice cream",
+        "fr": "Duo de mochis glacés",
+        "it": "Duo di mochi gelato",
+        "zh": "冰淇淋麻糬双拼"
+      },
+      "order": 20,
+      "price": 6.5,
+      "slug": {
+        "_type": "slug",
+        "current": "duo-mochis-glaces"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-edamame",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-entrees",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Sojabohnen mit Fleur de Sel",
+        "en": "Soybeans with fleur de sel",
+        "fr": "Fèves de soja à la fleur de sel",
+        "it": "Fagioli di soia al fior di sale",
+        "zh": "撒上盐之花的毛豆"
+      },
+      "isGlutenFree": true,
+      "isVegetarian": true,
+      "name": {
+        "_type": "localeString",
+        "de": "Edamame",
+        "en": "Edamame",
+        "fr": "Edamame",
+        "it": "Edamame",
+        "zh": "Edamame（盐水毛豆）"
+      },
+      "nameJp": "枝豆",
+      "order": 40,
+      "price": 4.9,
+      "slug": {
+        "_type": "slug",
+        "current": "edamame"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-fu",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Fruchtig, sehr leicht.",
+        "en": "Fruity, very light.",
+        "fr": "Fruité, très léger.",
+        "it": "Fruttato, molto leggero.",
+        "zh": "果香，十分轻盈。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Fu ~ 8°",
+        "en": "Fu ~ 8°",
+        "fr": "Fu ~ 8°",
+        "it": "Fu ~ 8°",
+        "zh": "Fu ~ 8°"
+      },
+      "order": 30,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "fu"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-ginger-highball",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-highball",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Die Variante mit Ingwer.",
+        "en": "The ginger version.",
+        "fr": "Déclinaison au gingembre.",
+        "it": "La variante allo zenzero.",
+        "zh": "生姜风味版本。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Ginger Highball",
+        "en": "Ginger Highball",
+        "fr": "Ginger Highball",
+        "it": "Ginger Highball",
+        "zh": "Ginger Highball（姜汁嗨棒）"
+      },
+      "order": 20,
+      "price": 9,
+      "slug": {
+        "_type": "slug",
+        "current": "ginger-highball"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-gyozas",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-entrees",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Gebratene Teigtaschen. Füllung nach Wahl: Huhn, Schwein oder Gemüse.",
+        "en": "Pan-fried dumplings. Filling of your choice: chicken, pork or vegetables.",
+        "fr": "Raviolis grillés. Garniture au choix : poulet, porc ou légumes.",
+        "it": "Ravioli alla piastra. Ripieno a scelta: pollo, maiale o verdure.",
+        "zh": "日式煎饺。馅料任选：鸡肉、猪肉或蔬菜。"
+      },
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-2eebf1e0022bd00cab0bfffe9e74413f8bef1710-2500x2101-jpg",
+          "_type": "reference"
+        }
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Gyozas",
+        "en": "Gyozas",
+        "fr": "Gyozas",
+        "it": "Gyozas",
+        "zh": "Gyozas（煎饺）"
+      },
+      "nameJp": "餃子",
+      "order": 20,
+      "price": 4.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.9,
+          "quantity": 3,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 8.9,
+          "quantity": 6,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v2",
+          "_type": "priceVariant",
+          "price": 12.5,
+          "quantity": 9,
+          "unit": "pcs"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "gyozas"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-hachiko",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cocktails-sans-alcool",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Yuzu, Pfirsich und Ginger Ale.",
+        "en": "Yuzu, peach and ginger ale.",
+        "fr": "Yuzu, pêche et ginger ale.",
+        "it": "Yuzu, pesca e ginger ale.",
+        "zh": "柚子、蜜桃和姜汁汽水。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Hachiko",
+        "en": "Hachiko",
+        "fr": "Hachiko",
+        "it": "Hachiko",
+        "zh": "Hachiko"
+      },
+      "order": 10,
+      "price": 7.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 7.5,
+          "quantity": 30,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "hachiko"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-hibiki",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Hibiki",
+        "en": "Hibiki",
+        "fr": "Hibiki",
+        "it": "Hibiki",
+        "zh": "Hibiki"
+      },
+      "order": 40,
+      "price": 14,
+      "slug": {
+        "_type": "slug",
+        "current": "hibiki"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Whiskys",
+        "en": "Whiskies",
+        "fr": "Whiskies",
+        "it": "Whisky",
+        "zh": "威士忌"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-highball",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-highball",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Japanischer Whisky, mit Soda aufgefüllt.",
+        "en": "Japanese whisky topped up with soda.",
+        "fr": "Whisky japonais allongé au soda.",
+        "it": "Whisky giapponese allungato con soda.",
+        "zh": "日本威士忌兑苏打水。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Highball",
+        "en": "Highball",
+        "fr": "Highball",
+        "it": "Highball",
+        "zh": "Highball（嗨棒）"
+      },
+      "order": 10,
+      "price": 8.5,
+      "slug": {
+        "_type": "slug",
+        "current": "highball"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-infusions",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Auswahl je nach Verfügbarkeit.",
+        "en": "Selection depending on availability.",
+        "fr": "Sélection selon disponibilités.",
+        "it": "Selezione secondo disponibilità.",
+        "zh": "品种视供应情况而定。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Kräutertees",
+        "en": "Herbal teas",
+        "fr": "Infusions",
+        "it": "Infusi",
+        "zh": "花草茶"
+      },
+      "order": 60,
+      "price": 4.5,
+      "slug": {
+        "_type": "slug",
+        "current": "infusions"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-japanese-coffee",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Espresso, japanischer Whisky und Schlagsahne.",
+        "en": "Espresso, Japanese whisky and whipped cream.",
+        "fr": "Expresso, whisky japonais et chantilly.",
+        "it": "Espresso, whisky giapponese e panna montata.",
+        "zh": "意式浓缩咖啡、日本威士忌和鲜奶油。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Japanischer Kaffee",
+        "en": "Japanese Coffee",
+        "fr": "Japanese Coffee",
+        "it": "Caffè giapponese",
+        "zh": "日式咖啡"
+      },
+      "order": 40,
+      "price": 8.9,
+      "slug": {
+        "_type": "slug",
+        "current": "japanese-coffee"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Kaffee",
+        "en": "Coffees",
+        "fr": "Cafés",
+        "it": "Caffè",
+        "zh": "咖啡"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-jidai-okure",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Rund und ausgewogen.",
+        "en": "Round and balanced.",
+        "fr": "Rond et équilibré.",
+        "it": "Rotondo ed equilibrato.",
+        "zh": "圆润而平衡。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Jidai okure ~ 15,5°",
+        "en": "Jidai okure ~ 15,5°",
+        "fr": "Jidai okure ~ 15,5°",
+        "it": "Jidai okure ~ 15,5°",
+        "zh": "Jidai okure ~ 15,5°"
+      },
+      "order": 40,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "jidai-okure"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-junmaishu",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Kräftig und vollmundig.",
+        "en": "Powerful and rich.",
+        "fr": "Puissant et riche.",
+        "it": "Potente e ricco.",
+        "zh": "强劲而醇厚。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Junmaishu ~ 15,5°",
+        "en": "Junmaishu ~ 15,5°",
+        "fr": "Junmaishu ~ 15,5°",
+        "it": "Junmaishu ~ 15,5°",
+        "zh": "Junmaishu ~ 15,5°"
+      },
+      "order": 50,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "junmaishu"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-karaage",
+      "_rev": "lWwPwzVj4paFn3vV2OdaYQ",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-24T00:34:23Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-entrees",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Mariniertes und frittiertes Hähnchen, hausgemacht",
+        "en": "Homemade marinated fried chicken",
+        "fr": "Poulet mariné et frit maison",
+        "it": "Pollo marinato e fritto, fatto in casa",
+        "zh": "自家腌制炸鸡"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Karaage",
+        "en": "Karaage",
+        "fr": "Karaage",
+        "it": "Karaage",
+        "zh": "Karaage（日式炸鸡）"
+      },
+      "nameJp": "唐揚げ",
+      "order": 10,
+      "price": 5.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.5,
+          "quantity": 3,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 9.9,
+          "quantity": 6,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v2",
+          "_type": "priceVariant",
+          "price": 13.9,
+          "quantity": 9,
+          "unit": "pcs"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "karaage"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-karaage-mazesoba",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-mazesoba",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Frittiertes Hähnchen, Frühlingszwiebel, Rettich (Daikon), Nori und Onsen-Ei.",
+        "en": "Fried chicken, spring onion, daikon (radish), nori and onsen egg (slow-cooked).",
+        "fr": "Poulet frit, cébette, daikon, nori et œuf onsen.",
+        "it": "Pollo fritto, cipollotto, daikon, alga nori e uovo onsen.",
+        "zh": "炸鸡、葱花、白萝卜、海苔和温泉蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Karaage Mazesoba",
+        "en": "Karaage Mazesoba",
+        "fr": "Karaage Mazesoba",
+        "it": "Karaage Mazesoba",
+        "zh": "Karaage Mazesoba（炸鸡拌面）"
+      },
+      "order": 10,
+      "price": 15.5,
+      "slug": {
+        "_type": "slug",
+        "current": "karaage-mazesoba"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-kinrei",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Rund, fruchtig und seidig.",
+        "en": "Round, fruity and silky.",
+        "fr": "Rond, fruité et soyeux.",
+        "it": "Rotondo, fruttato e setoso.",
+        "zh": "圆润、果香、丝滑。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Kinrei ~ 15,5°",
+        "en": "Kinrei ~ 15,5°",
+        "fr": "Kinrei ~ 15,5°",
+        "it": "Kinrei ~ 15,5°",
+        "zh": "Kinrei ~ 15,5°"
+      },
+      "order": 20,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "kinrei"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-kiyomi",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Kiyomi, weißer Rum",
+        "en": "Kiyomi, white rum",
+        "fr": "Kiyomi, rhum blanc",
+        "it": "Kiyomi, rum bianco",
+        "zh": "Kiyomi，白朗姆酒"
+      },
+      "order": 70,
+      "price": 8.5,
+      "slug": {
+        "_type": "slug",
+        "current": "kiyomi"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Rum",
+        "en": "Rums",
+        "fr": "Rhums",
+        "it": "Rum",
+        "zh": "朗姆酒"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-lisbeth",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-eaux-minerales",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Lisbeth blau, grün, rot",
+        "en": "Lisbeth blue, green, red",
+        "fr": "Lisbeth bleu, verte, rouge",
+        "it": "Lisbeth blu, verde, rossa",
+        "zh": "Lisbeth（蓝标、绿标、红标）"
+      },
+      "order": 10,
+      "price": 3.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 3.5,
+          "quantity": 50,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "lisbeth"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-little-tokyo",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-menu-enfant",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Dicke Nudeln, zwei Karaage (frittiertes Hähnchen), Edamame und ein halbes mariniertes Ei.",
+        "en": "Thick noodles, two karaage (fried chicken), edamame and half a marinated egg.",
+        "fr": "Nouilles épaisses, deux karaage, edamame et demi-œuf mariné.",
+        "it": "Noodles spessi, due karaage (pollo fritto), edamame e mezzo uovo marinato.",
+        "zh": "粗面、两块日式炸鸡、毛豆和半颗溏心蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Little Tokyo",
+        "en": "Little Tokyo",
+        "fr": "Little Tokyo",
+        "it": "Little Tokyo",
+        "zh": "Little Tokyo"
+      },
+      "order": 10,
+      "price": 9.9,
+      "slug": {
+        "_type": "slug",
+        "current": "little-tokyo"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Zur Auswahl",
+        "en": "Your choice",
+        "fr": "Au choix",
+        "it": "A scelta",
+        "zh": "任选其一"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-lovely",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cocktails-sans-alcool",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Rose, Litschi, Zitrone und Limonade.",
+        "en": "Rose, lychee, lemon and lemonade.",
+        "fr": "Rose, litchi, citron et limonade.",
+        "it": "Rosa, litchi, limone e limonata.",
+        "zh": "玫瑰、荔枝、柠檬和柠檬汽水。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Lovely",
+        "en": "Lovely",
+        "fr": "Lovely",
+        "it": "Lovely",
+        "zh": "Lovely"
+      },
+      "order": 20,
+      "price": 7.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 7.5,
+          "quantity": 30,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "lovely"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-mini-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-menu-enfant",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Tokyo oder Miso.",
+        "en": "Tokyo or Miso.",
+        "fr": "Tokyo ou Miso.",
+        "it": "Tokyo o Miso.",
+        "zh": "东京拉面或味噌拉面。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Mini Ramen",
+        "en": "Mini Ramen",
+        "fr": "Mini Ramen",
+        "it": "Mini Ramen",
+        "zh": "Mini Ramen（迷你拉面）"
+      },
+      "order": 20,
+      "price": 9.9,
+      "slug": {
+        "_type": "slug",
+        "current": "mini-ramen"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Zur Auswahl",
+        "en": "Your choice",
+        "fr": "Au choix",
+        "it": "A scelta",
+        "zh": "任选其一"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-miso-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-ramen",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Kräftige Hühnerbrühe mit rotem Miso, Schweine-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel und Sojasprossen.",
+        "en": "Rich chicken broth with red miso, chashu (braised pork), half a marinated egg, spring onion and bean sprouts.",
+        "fr": "Bouillon de poulet épais au miso rouge, chashu de porc, demi-œuf mariné, cébette et pousses de soja.",
+        "it": "Brodo di pollo denso al miso rosso, chashu di maiale, mezzo uovo marinato, cipollotto e germogli di soia.",
+        "zh": "红味噌浓鸡汤底，配猪肉叉烧、半颗溏心蛋、葱花和豆芽。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Miso Ramen",
+        "en": "Miso Ramen",
+        "fr": "Miso Ramen",
+        "it": "Miso Ramen",
+        "zh": "Miso Ramen（味噌拉面）"
+      },
+      "order": 40,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "miso-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-miso-vegetarien",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-ramen",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+        "en": "Vegetable broth with red miso, teriyaki tofu, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
+        "fr": "Bouillon de légumes au miso rouge, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
+        "it": "Brodo vegetale al miso rosso, tofu teriyaki, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
+        "zh": "红味噌蔬菜汤底，配照烧豆腐、豆芽、小白菜、白萝卜和半颗溏心蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": true,
+      "name": {
+        "_type": "localeString",
+        "de": "Miso vegetarisch",
+        "en": "Vegetarian Miso",
+        "fr": "Miso végétarien",
+        "it": "Miso vegetariano",
+        "zh": "素食味噌拉面"
+      },
+      "order": 50,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "miso-vegetarien"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-nana",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cocktails-signature",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Gin, Litschi, Rose, Zitrone und Limonade.",
+        "en": "Gin, lychee, rose, lemon and lemonade.",
+        "fr": "Gin, litchi, rose, citron et limonade.",
+        "it": "Gin, litchi, rosa, limone e limonata.",
+        "zh": "金酒、荔枝、玫瑰、柠檬和柠檬汽水。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Nana",
+        "en": "Nana",
+        "fr": "Nana",
+        "it": "Nana",
+        "zh": "Nana"
+      },
+      "order": 30,
+      "price": 9,
+      "slug": {
+        "_type": "slug",
+        "current": "nana"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-nana-spritz",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-spritz",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Rose, Litschi, Himbeere, Prosecco und Sprudelwasser",
+        "en": "Rose, Lychee, Raspberry, Prosecco and sparkling water",
+        "fr": "Rose, Litchi, Framboise, Prosecco et eau pétillante",
+        "it": "Rosa, Litchi, Lampone, Prosecco e acqua frizzante",
+        "zh": "玫瑰、荔枝、覆盆子、普罗塞克起泡酒和气泡水"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Nana Spritz",
+        "en": "Nana Spritz",
+        "fr": "Nana Spritz",
+        "it": "Nana Spritz",
+        "zh": "Nana Spritz"
+      },
+      "order": 40,
+      "price": 8.9,
+      "slug": {
+        "_type": "slug",
+        "current": "nana-spritz"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-natsu",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cocktails-signature",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Prickelnder Sake, Matcha, Basilikum, Gurke und ein Schuss Ginger Ale.",
+        "en": "Sparkling sake, matcha, basil, cucumber and a dash of ginger ale.",
+        "fr": "Saké pétillant, matcha, basilic, concombre et pointe de ginger ale.",
+        "it": "Sakè frizzante, matcha, basilico, cetriolo e un tocco di ginger ale.",
+        "zh": "起泡清酒、抹茶、罗勒、黄瓜，加少许姜汁汽水。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Natsu",
+        "en": "Natsu",
+        "fr": "Natsu",
+        "it": "Natsu",
+        "zh": "Natsu"
+      },
+      "order": 10,
+      "price": 9,
+      "slug": {
+        "_type": "slug",
+        "current": "natsu"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-nikka-from-the-barrel",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Nikka from the Barrel",
+        "en": "Nikka from the Barrel",
+        "fr": "Nikka from the Barrel",
+        "it": "Nikka from the Barrel",
+        "zh": "Nikka from the Barrel"
+      },
+      "order": 20,
+      "price": 10.5,
+      "slug": {
+        "_type": "slug",
+        "current": "nikka-from-the-barrel"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Whiskys",
+        "en": "Whiskies",
+        "fr": "Whiskies",
+        "it": "Whisky",
+        "zh": "威士忌"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-oeuf-marine-entier",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-extras",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Ganzes mariniertes Ei",
+        "en": "Whole marinated egg",
+        "fr": "Oeuf mariné entier",
+        "it": "Uovo marinato intero",
+        "zh": "整颗溏心蛋"
+      },
+      "order": 10,
+      "price": 2,
+      "slug": {
+        "_type": "slug",
+        "current": "oeuf-marine-entier"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-oeuf-onsen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-extras",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Onsen-Ei (langsam gegart)",
+        "en": "Onsen egg (slow-cooked)",
+        "fr": "Oeuf onsen",
+        "it": "Uovo onsen (cotto a bassa temperatura)",
+        "zh": "温泉蛋"
+      },
+      "order": 20,
+      "price": 2,
+      "slug": {
+        "_type": "slug",
+        "current": "oeuf-onsen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-peach-passion-spritz",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-spritz",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Peach Passion Spritz",
+        "en": "Peach Passion Spritz",
+        "fr": "Peach Passion Spritz",
+        "it": "Peach Passion Spritz",
+        "zh": "Peach Passion Spritz（蜜桃百香果气泡鸡尾酒）"
+      },
+      "order": 30,
+      "price": 8.9,
+      "slug": {
+        "_type": "slug",
+        "current": "peach-passion-spritz"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-ramune",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-softs",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Japanische Limonade, nach Wahl: Yuzu, Erdbeere oder Litschi.",
+        "en": "Japanese soda, choice of yuzu, strawberry or lychee.",
+        "fr": "Au choix : yuzu, fraise ou litchi.",
+        "it": "Bibita giapponese, a scelta: yuzu, fragola o litchi.",
+        "zh": "日本汽水，口味可选：柚子、草莓或荔枝。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Ramune",
+        "en": "Ramune",
+        "fr": "Ramune",
+        "it": "Ramune",
+        "zh": "Ramune（波子汽水）"
+      },
+      "order": 10,
+      "price": 5.6,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.6,
+          "quantity": 20,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "ramune"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-riesling-alsace-sperry",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-vins",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Riesling Alsace ~ Sperry",
+        "en": "Riesling Alsace ~ Sperry",
+        "fr": "Riesling Alsace ~ Sperry",
+        "it": "Riesling Alsace ~ Sperry",
+        "zh": "Riesling Alsace ~ Sperry（阿尔萨斯雷司令）"
+      },
+      "order": 10,
+      "price": 5.5,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 5.5,
+          "quantity": 12,
+          "unit": "cl"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 24,
+          "quantity": 75,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "riesling-alsace-sperry"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Weißweine",
+        "en": "White wines",
+        "fr": "Vins blancs",
+        "it": "Vini bianchi",
+        "zh": "白葡萄酒"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-ryoma",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Ryoma, brauner Rum",
+        "en": "Ryoma, amber rum",
+        "fr": "Ryoma, rhum ambré",
+        "it": "Ryoma, rum ambrato",
+        "zh": "Ryoma，琥珀朗姆酒"
+      },
+      "order": 60,
+      "price": 8.5,
+      "slug": {
+        "_type": "slug",
+        "current": "ryoma"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Rum",
+        "en": "Rums",
+        "fr": "Rhums",
+        "it": "Rum",
+        "zh": "朗姆酒"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-sakura-blossom",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cocktails-signature",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Litschi, Rose und prickelnder Sake.",
+        "en": "Lychee, rose and sparkling sake.",
+        "fr": "Litchi, rose et saké pétillant.",
+        "it": "Litchi, rosa e sakè frizzante.",
+        "zh": "荔枝、玫瑰和起泡清酒。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Sakura Blossom",
+        "en": "Sakura Blossom",
+        "fr": "Sakura Blossom",
+        "it": "Sakura Blossom",
+        "zh": "Sakura Blossom"
+      },
+      "order": 20,
+      "price": 8.5,
+      "slug": {
+        "_type": "slug",
+        "current": "sakura-blossom"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-sirop-a-leau",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-softs",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Grenadine, Erdbeere, Zitrone, Pfirsich, Litschi, Passionsfrucht oder Rose.",
+        "en": "grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+        "fr": "grenadine, fraise, citron, pêche, litchi, passion ou rose.",
+        "it": "granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+        "zh": "红石榴、草莓、柠檬、蜜桃、荔枝、百香果或玫瑰。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Sirup mit Wasser",
+        "en": "Syrup with water",
+        "fr": "Sirop à l'eau",
+        "it": "Sciroppo con acqua",
+        "zh": "果味糖浆水"
+      },
+      "order": 30,
+      "price": 3,
+      "slug": {
+        "_type": "slug",
+        "current": "sirop-a-leau"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-takoyaki",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-entrees",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Zart schmelzende Bällchen mit Oktopus",
+        "en": "Melt-in-the-mouth octopus balls",
+        "fr": "Boulettes fondantes au poulpe",
+        "it": "Polpettine morbide al polpo",
+        "zh": "软嫩的章鱼小丸子"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Takoyaki",
+        "en": "Takoyaki",
+        "fr": "Takoyaki",
+        "it": "Takoyaki",
+        "zh": "Takoyaki（章鱼小丸子）"
+      },
+      "nameJp": "たこ焼き",
+      "order": 30,
+      "price": 4.9,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.9,
+          "quantity": 3,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v1",
+          "_type": "priceVariant",
+          "price": 8.9,
+          "quantity": 6,
+          "unit": "pcs"
+        },
+        {
+          "_key": "v2",
+          "_type": "priceVariant",
+          "price": 12.5,
+          "quantity": 9,
+          "unit": "pcs"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "takoyaki"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tantan-mazesoba",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-tantan-umai",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Nudeln zum Mischen ohne Brühe, Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel.",
+        "en": "Noodles to mix without broth, sesame paste, chili oil, minced beef, onsen egg (slow-cooked) and spring onion.",
+        "fr": "Nouilles à mélanger sans bouillon, pâte de sésame, huile de piment, bœuf haché, œuf onsen et cébette.",
+        "it": "Noodles da mescolare senza brodo, pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto.",
+        "zh": "无汤拌面，配芝麻酱、辣油、牛肉末、温泉蛋和葱花。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tantan Mazesoba",
+        "en": "Tantan Mazesoba",
+        "fr": "Tantan Mazesoba",
+        "it": "Tantan Mazesoba",
+        "zh": "Tantan Mazesoba（担担拌面）"
+      },
+      "order": 30,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tantan-mazesoba"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tantan-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "badges": [
+        "bestseller"
+      ],
+      "category": {
+        "_ref": "m26-cat-tantan-umai",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Hühnerbrühe mit Sesam, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+        "en": "Sesame chicken broth, chili oil, minced beef, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
+        "fr": "Bouillon de poulet au sésame, huile de piment, bœuf haché, pousses de soja, pak-choï, daikon et demi-œuf mariné.",
+        "it": "Brodo di pollo al sesamo, olio al peperoncino, manzo macinato, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
+        "zh": "芝麻鸡汤底，配辣油、牛肉末、豆芽、小白菜、白萝卜和半颗溏心蛋。"
+      },
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-8edb72dc28b31ed77c6dadb4722da6c2e68b3e7e-2500x2130-jpg",
+          "_type": "reference"
+        }
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tantan Ramen",
+        "en": "Tantan Ramen",
+        "fr": "Tantan Ramen",
+        "it": "Tantan Ramen",
+        "zh": "Tantan Ramen（担担拉面）"
+      },
+      "order": 10,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tantan-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tantan-tsukemen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-tantan-umai",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Nudeln und Toppings zum Eintauchen in eine scharfe Sesambrühe: mariniertes Ei, Frühlingszwiebel und Bambussprossen.",
+        "en": "Noodles and toppings to dip in a spicy sesame broth: marinated egg, spring onion and bamboo shoots.",
+        "fr": "Nouilles et garnitures à tremper dans un bouillon au sésame pimenté : œuf mariné, cébette et bambou.",
+        "it": "Noodles e condimenti da intingere in un brodo al sesamo piccante: uovo marinato, cipollotto e germogli di bambù.",
+        "zh": "面条和配料蘸香辣芝麻汤享用：溏心蛋、葱花和笋干。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tantan Tsukemen",
+        "en": "Tantan Tsukemen",
+        "fr": "Tantan Tsukemen",
+        "it": "Tantan Tsukemen",
+        "zh": "Tantan Tsukemen（担担蘸面）"
+      },
+      "order": 40,
+      "price": 16.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tantan-tsukemen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tantan-udon",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-udon",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Udon (dicke Weizennudeln) mit Sesam, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und Onsen-Ei.",
+        "en": "Udon (thick wheat noodles) with sesame, chili oil, minced beef, bean sprouts, bok choy, daikon (radish) and onsen egg (slow-cooked).",
+        "fr": "Udon au sésame, huile de piment, bœuf haché, pousses de soja, pak-choï, daikon et œuf onsen.",
+        "it": "Udon (noodles di grano spessi) al sesamo, olio al peperoncino, manzo macinato, germogli di soia, pak choi, daikon e uovo onsen.",
+        "zh": "芝麻乌冬面，配辣油、牛肉末、豆芽、小白菜、白萝卜和温泉蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tantan Udon",
+        "en": "Tantan Udon",
+        "fr": "Tantan Udon",
+        "it": "Tantan Udon",
+        "zh": "Tantan Udon（担担乌冬面）"
+      },
+      "order": 10,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tantan-udon"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-the-chita",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "The Chita",
+        "en": "The Chita",
+        "fr": "The Chita",
+        "it": "The Chita",
+        "zh": "The Chita"
+      },
+      "order": 30,
+      "price": 9,
+      "slug": {
+        "_type": "slug",
+        "current": "the-chita"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Whiskys",
+        "en": "Whiskies",
+        "fr": "Whiskies",
+        "it": "Whisky",
+        "zh": "威士忌"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-the-glace-peche",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-thes-glaces",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Pfirsich-Eistee",
+        "en": "Peach iced tea",
+        "fr": "Thé glacé pêche",
+        "it": "Tè freddo alla pesca",
+        "zh": "蜜桃冰茶"
+      },
+      "order": 30,
+      "price": 4.2,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.2,
+          "quantity": 30,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "the-glace-peche"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-the-noir-glace-litchi",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-thes-glaces",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Schwarzer Eistee mit Litschi",
+        "en": "Lychee iced black tea",
+        "fr": "Thé noir glacé au litchi",
+        "it": "Tè nero freddo al litchi",
+        "zh": "荔枝冰红茶"
+      },
+      "order": 20,
+      "price": 4.2,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.2,
+          "quantity": 33,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "the-noir-glace-litchi"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-thes-verts-japonais",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-cafes-thes",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Nach Wahl: Genmaicha, Sencha, Fleur de Geisha, Zitrus-Sencha oder Grand jasmin Chun Feng.",
+        "en": "Choice of genmaicha, sencha, Fleur de Geisha, citrus sencha or Grand jasmin Chun Feng.",
+        "fr": "Au choix : genmaïcha, sencha, Fleur de Geisha, sencha agrumes ou Grand jasmin Chun Feng.",
+        "it": "A scelta: genmaicha, sencha, Fleur de Geisha, sencha agli agrumi o Grand jasmin Chun Feng.",
+        "zh": "可选：玄米茶、煎茶、Fleur de Geisha、柑橘煎茶或 Grand jasmin Chun Feng。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Japanische Grüntees",
+        "en": "Japanese green teas",
+        "fr": "Thés verts japonais",
+        "it": "Tè verdi giapponesi",
+        "zh": "日本绿茶"
+      },
+      "order": 50,
+      "price": 4.5,
+      "slug": {
+        "_type": "slug",
+        "current": "thes-verts-japonais"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tiramisu-framboise-litchi",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-desserts",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Himbeer-Litschi-Tiramisu",
+        "en": "Raspberry & lychee tiramisu",
+        "fr": "Tiramisu framboise & litchi",
+        "it": "Tiramisù lampone e litchi",
+        "zh": "覆盆子荔枝提拉米苏"
+      },
+      "order": 40,
+      "price": 6.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tiramisu-framboise-litchi"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tiramisu-matcha",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-desserts",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Matcha-Tiramisu",
+        "en": "Matcha tiramisu",
+        "fr": "Tiramisu matcha",
+        "it": "Tiramisù al matcha",
+        "zh": "抹茶提拉米苏"
+      },
+      "order": 30,
+      "price": 6.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tiramisu-matcha"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tofu-mazesoba",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-mazesoba",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Teriyaki-Tofu, Frühlingszwiebel, Rettich (Daikon), Nori und Onsen-Ei.",
+        "en": "Teriyaki tofu, spring onion, daikon (radish), nori and onsen egg (slow-cooked).",
+        "fr": "Tofu teriyaki, cébette, daikon, nori et œuf onsen.",
+        "it": "Tofu teriyaki, cipollotto, daikon, alga nori e uovo onsen.",
+        "zh": "照烧豆腐、葱花、白萝卜、海苔和温泉蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tofu Mazesoba",
+        "en": "Tofu Mazesoba",
+        "fr": "Tofu Mazesoba",
+        "it": "Tofu Mazesoba",
+        "zh": "Tofu Mazesoba（豆腐拌面）"
+      },
+      "order": 30,
+      "price": 14.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tofu-mazesoba"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-toki",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Toki",
+        "en": "Toki",
+        "fr": "Toki",
+        "it": "Toki",
+        "zh": "Toki"
+      },
+      "order": 10,
+      "price": 8.5,
+      "slug": {
+        "_type": "slug",
+        "current": "toki"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Whiskys",
+        "en": "Whiskies",
+        "fr": "Whiskies",
+        "it": "Whisky",
+        "zh": "威士忌"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-tokyo-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-ramen",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Klare Hühnerbrühe, Schweine-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+        "en": "Clear chicken broth, chashu (braised pork), half a marinated egg, spring onion, bamboo shoots and bok choy.",
+        "fr": "Bouillon de poulet clair, chashu de porc, demi-œuf mariné, cébette, bambou et pak-choï.",
+        "it": "Brodo di pollo chiaro, chashu di maiale, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
+        "zh": "清鸡汤底，配猪肉叉烧、半颗溏心蛋、葱花、笋干和小白菜。"
+      },
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-6d0c99f112e1516eddc14be7cbf877c977baa0b0-2500x2130-jpg",
+          "_type": "reference"
+        }
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Tokyo Ramen",
+        "en": "Tokyo Ramen",
+        "fr": "Tokyo Ramen",
+        "it": "Tokyo Ramen",
+        "zh": "Tokyo Ramen（东京拉面）"
+      },
+      "order": 20,
+      "price": 14.9,
+      "slug": {
+        "_type": "slug",
+        "current": "tokyo-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-trio-degustation",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Drei von unserem Team ausgewählte Sakes.",
+        "en": "Three sakes selected by our team.",
+        "fr": "Trois sakés sélectionnés par notre équipe.",
+        "it": "Tre sakè selezionati dal nostro team.",
+        "zh": "由本店团队精选的三款清酒。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Verkostungs-Trio",
+        "en": "Tasting trio",
+        "fr": "Trio dégustation",
+        "it": "Trio degustazione",
+        "zh": "清酒品鉴三杯"
+      },
+      "order": 70,
+      "price": 18,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "label": {
+            "_type": "localeString",
+            "de": "3 × 6cl",
+            "en": "3 × 6cl",
+            "fr": "3 × 6cl",
+            "it": "3 × 6cl",
+            "zh": "3 × 6cl"
+          },
+          "price": 18
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "trio-degustation"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-udon-boeuf-cinq-epices",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-udon",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Tsuyu-Brühe, Rinderhackfleisch mit Fünf-Gewürze-Mischung, Onsen-Ei und Frühlingszwiebel.",
+        "en": "Tsuyu broth, five-spice minced beef, onsen egg (slow-cooked) and spring onion.",
+        "fr": "Bouillon tsuyu, bœuf haché aux cinq épices, œuf onsen et cébette.",
+        "it": "Brodo tsuyu, manzo macinato alle cinque spezie, uovo onsen e cipollotto.",
+        "zh": "日式酱油汤底，配五香牛肉末、温泉蛋和葱花。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Udon mit Fünf-Gewürze-Rind",
+        "en": "Five-spice beef udon",
+        "fr": "Udon au bœuf aux cinq épices",
+        "it": "Udon al manzo alle cinque spezie",
+        "zh": "五香牛肉乌冬面"
+      },
+      "order": 30,
+      "price": 15.5,
+      "slug": {
+        "_type": "slug",
+        "current": "udon-boeuf-cinq-epices"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-udon-karaage",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-udon",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Tsuyu-Brühe, frittiertes Hähnchen, Onsen-Ei und Frühlingszwiebel.",
+        "en": "Tsuyu broth, fried chicken, onsen egg (slow-cooked) and spring onion.",
+        "fr": "Bouillon tsuyu, poulet frit, œuf onsen et cébette.",
+        "it": "Brodo tsuyu, pollo fritto, uovo onsen e cipollotto.",
+        "zh": "日式酱油汤底，配炸鸡、温泉蛋和葱花。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Udon Karaage",
+        "en": "Udon Karaage",
+        "fr": "Udon Karaage",
+        "it": "Udon Karaage",
+        "zh": "Udon Karaage（炸鸡乌冬面）"
+      },
+      "order": 20,
+      "price": 15.5,
+      "slug": {
+        "_type": "slug",
+        "current": "udon-karaage"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-umeshu-spritz",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-spritz",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Umeshu Spritz",
+        "en": "Umeshu Spritz",
+        "fr": "Umeshu Spritz",
+        "it": "Umeshu Spritz",
+        "zh": "Umeshu Spritz（梅酒气泡鸡尾酒）"
+      },
+      "order": 20,
+      "price": 8.9,
+      "slug": {
+        "_type": "slug",
+        "current": "umeshu-spritz"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-wantan-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-ramen",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wan-Tans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+        "en": "Chicken broth, chashu (braised chicken), chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+        "fr": "Bouillon de poulet, chashu de poulet, ravioli de poulet, demi-œuf mariné, cébette, bambou et pak-choï.",
+        "it": "Brodo di pollo, chashu di pollo, ravioli di pollo, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
+        "zh": "鸡汤底，配鸡肉叉烧、鸡肉云吞、半颗溏心蛋、葱花、笋干和小白菜。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Wantan Ramen",
+        "en": "Wantan Ramen",
+        "fr": "Wantan Ramen",
+        "it": "Wantan Ramen",
+        "zh": "Wantan Ramen（云吞拉面）"
+      },
+      "order": 30,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "wantan-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-yamazaki",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-whiskies-rhums",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Yamazaki",
+        "en": "Yamazaki",
+        "fr": "Yamazaki",
+        "it": "Yamazaki",
+        "zh": "Yamazaki"
+      },
+      "order": 50,
+      "price": 13,
+      "slug": {
+        "_type": "slug",
+        "current": "yamazaki"
+      },
+      "subgroup": {
+        "_type": "localeString",
+        "de": "Whiskys",
+        "en": "Whiskies",
+        "fr": "Whiskies",
+        "it": "Whisky",
+        "zh": "威士忌"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-yasai-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-tantan-umai",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Gemüsebrühe mit Sesam, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+        "en": "Sesame vegetable broth, chili oil, teriyaki tofu, bean sprouts, bok choy, daikon (radish) and half a marinated egg.",
+        "fr": "Bouillon de légumes au sésame, huile de piment, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
+        "it": "Brodo vegetale al sesamo, olio al peperoncino, tofu teriyaki, germogli di soia, pak choi, daikon e mezzo uovo marinato.",
+        "zh": "芝麻蔬菜汤底，配辣油、照烧豆腐、豆芽、小白菜、白萝卜和半颗溏心蛋。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": true,
+      "name": {
+        "_type": "localeString",
+        "de": "Yasai Ramen",
+        "en": "Yasai Ramen",
+        "fr": "Yasai Ramen",
+        "it": "Yasai Ramen",
+        "zh": "Yasai Ramen（素食担担拉面）"
+      },
+      "order": 20,
+      "price": 15.9,
+      "slug": {
+        "_type": "slug",
+        "current": "yasai-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-yuzu-maison",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-thes-glaces",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Frisch, leicht säuerlich.",
+        "en": "Fresh, slightly tangy.",
+        "fr": "Frais, légèrement acidulé.",
+        "it": "Fresco, leggermente acidulo.",
+        "zh": "清爽，微酸。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Yuzu hausgemacht",
+        "en": "Homemade yuzu",
+        "fr": "Yuzu maison",
+        "it": "Yuzu fatto in casa",
+        "zh": "自制柚子冰茶"
+      },
+      "order": 10,
+      "price": 4.2,
+      "prices": [
+        {
+          "_key": "v0",
+          "_type": "priceVariant",
+          "price": 4.2,
+          "quantity": 30,
+          "unit": "cl"
+        }
+      ],
+      "slug": {
+        "_type": "slug",
+        "current": "yuzu-maison"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-yuzu-ramen",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-ramen",
+        "_type": "reference"
+      },
+      "description": {
+        "_type": "localeText",
+        "de": "Klare Hühnerbrühe mit Yuzusaft, Hähnchen-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+        "en": "Clear chicken broth with yuzu juice, chashu (braised chicken), half a marinated egg, spring onion, bamboo shoots and bok choy.",
+        "fr": "Bouillon de poulet clair au jus de yuzu, chashu de poulet, demi-œuf mariné, cébette, bambou et pak-choï.",
+        "it": "Brodo di pollo chiaro al succo di yuzu, chashu di pollo, mezzo uovo marinato, cipollotto, germogli di bambù e pak choi.",
+        "zh": "清鸡汤底加柚子汁，配鸡肉叉烧、半颗溏心蛋、葱花、笋干和小白菜。"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Yuzu Ramen",
+        "en": "Yuzu Ramen",
+        "fr": "Yuzu Ramen",
+        "it": "Yuzu Ramen",
+        "zh": "Yuzu Ramen（柚子拉面）"
+      },
+      "order": 10,
+      "price": 14.9,
+      "slug": {
+        "_type": "slug",
+        "current": "yuzu-ramen"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-yuzu-spritz",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-spritz",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Yuzu Spritz",
+        "en": "Yuzu Spritz",
+        "fr": "Yuzu Spritz",
+        "it": "Yuzu Spritz",
+        "zh": "Yuzu Spritz（柚子气泡鸡尾酒）"
+      },
+      "order": 10,
+      "price": 8.9,
+      "slug": {
+        "_type": "slug",
+        "current": "yuzu-spritz"
+      }
+    },
+    {
+      "_createdAt": "2026-11-23T20:11:42Z",
+      "_id": "m26-item-zaku",
+      "_rev": "lWwPwzVj4paFn3vV2NnUyI",
+      "_type": "menuItem",
+      "_updatedAt": "2026-11-23T23:21:32Z",
+      "available": true,
+      "category": {
+        "_ref": "m26-cat-sakes-japonais",
+        "_type": "reference"
+      },
+      "isGlutenFree": false,
+      "isVegetarian": false,
+      "name": {
+        "_type": "localeString",
+        "de": "Zaku ~ 15,5°",
+        "en": "Zaku ~ 15,5°",
+        "fr": "Zaku ~ 15,5°",
+        "it": "Zaku ~ 15,5°",
+        "zh": "Zaku ~ 15,5°"
+      },
+      "order": 10,
+      "price": 9.8,
+      "slug": {
+        "_type": "slug",
+        "current": "zaku"
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "lang": "en",
+    "id": "m056",
+    "field": "Catégorie : note de bas",
+    "fr": "Inclus : un sirop à l'eau et une boule de glace au choix.",
+    "text": "Includes a flavoured syrup with water and a scoop of ice cream of your choice.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« A flavoured syrup with water » évoque le sirop concentré plutôt que la boisson préparée. Mieux vaut présenter l’eau comme la base de la boisson.",
+    "suggestion": "Includes still water with flavoured syrup and one scoop of ice cream in your choice of flavour."
+  },
+  {
+    "lang": "en",
+    "id": "m118",
+    "field": "Sirop à l'eau : nom",
+    "fr": "Sirop à l'eau",
+    "text": "Flavoured syrup with water",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« Flavoured syrup with water » est un calque peu naturel pour nommer une boisson. Placer l’eau en premier permet aussi de la distinguer du diabolo à la limonade.",
+    "suggestion": "Still water with flavoured syrup"
+  },
+  {
+    "lang": "de",
+    "id": "m013",
+    "field": "Tantan Ramen : description",
+    "fr": "Bouillon de poulet au sésame, huile de piment, bœuf haché, pousses de soja, pak-choï, daikon et demi-œuf mariné.",
+    "text": "Sesam-Hühnerbrühe, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« Rettich (Daikon) » désigne bien le bon légume, mais le glossaire prévoit simplement « Daikon ».",
+    "suggestion": "Sesam-Hühnerbrühe, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Daikon und ein halbes mariniertes Ei."
+  },
+  {
+    "lang": "de",
+    "id": "m015",
+    "field": "Yasai Ramen : description",
+    "fr": "Bouillon de légumes au sésame, huile de piment, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
+    "text": "Sesam-Gemüsebrühe, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« Rettich (Daikon) » désigne bien le bon légume, mais le glossaire prévoit simplement « Daikon ».",
+    "suggestion": "Sesam-Gemüsebrühe, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Daikon und ein halbes mariniertes Ei."
+  },
+  {
+    "lang": "de",
+    "id": "m031",
+    "field": "Miso végétarien : description",
+    "fr": "Bouillon de légumes au miso rouge, tofu teriyaki, pousses de soja, pak-choï, daikon et demi-oeuf mariné.",
+    "text": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und einem halben marinierten Ei.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« Rettich (Daikon) » désigne bien le bon légume, mais le glossaire prévoit simplement « Daikon ».",
+    "suggestion": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Daikon und einem halben marinierten Ei."
+  },
+  {
+    "lang": "de",
+    "id": "m125",
+    "field": "Catégorie : description",
+    "fr": "Service de 10cl, sauf trio.",
+    "text": "Je 10cl, außer beim Verkostungs-Trio.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "Dans cette phrase, « 10cl » s’écrit avec une espace entre le nombre et l’unité.",
+    "suggestion": "Je 10 cl, außer beim Verkostungstrio."
+  },
+  {
+    "lang": "de",
+    "id": "u:menu.intro",
+    "field": "UI string menu.intro",
+    "fr": "Dégustez nos ramens artisanaux faits maison, du bouillon aux nouilles de blé (poulet alsacien et farine du moulin de Sarralbe).",
+    "text": "Genießen Sie unsere handwerklich hergestellten Ramen: Von der Brühe bis zu den Weizennudeln ist alles hausgemacht (Hähnchen aus dem Elsass, Mehl aus der Mühle von Sarralbe).",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "« Mühle von Sarralbe » traduit le nom du fournisseur, qui doit rester « Moulin de Sarralbe ».",
+    "suggestion": "Genießen Sie unsere handwerklich hergestellten Ramen: Von der Brühe bis zu den Weizennudeln machen wir alles selbst – mit Hähnchen aus dem Elsass und Mehl aus der Moulin de Sarralbe."
+  },
+  {
+    "lang": "it",
+    "id": "m116",
+    "field": "Ramune : description",
+    "fr": "Au choix : yuzu, fraise ou litchi.",
+    "text": "Bibita giapponese. Gusti a scelta: yuzu, fragola o litchi.",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "« Bibita giapponese » ajoute une indication d’origine absente du descriptif imprimé, qui énumère seulement les parfums.",
+    "suggestion": "Gusti a scelta: yuzu, fragola o litchi."
+  },
+  {
+    "lang": "it",
+    "id": "m125",
+    "field": "Catégorie : description",
+    "fr": "Service de 10cl, sauf trio.",
+    "text": "Dose da 10cl, tranne la degustazione di tre sakè.",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« Dose da 10cl » évoque un dosage plutôt que la quantité servie au verre. Dans cette phrase, on espace aussi le nombre et l’unité : « 10 cl ».",
+    "suggestion": "10 cl a bicchiere, degustazione di tre sakè esclusa."
+  },
+  {
+    "lang": "it",
+    "id": "u:menu.intro",
+    "field": "UI string menu.intro",
+    "fr": "Dégustez nos ramens artisanaux faits maison, du bouillon aux nouilles de blé (poulet alsacien et farine du moulin de Sarralbe).",
+    "text": "Gusta i nostri ramen artigianali fatti in casa, dal brodo ai noodles di grano (pollo alsaziano e farina del mulino di Sarralbe).",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "« mulino di Sarralbe » traduit le nom propre du fournisseur, qui doit rester « Moulin de Sarralbe ».",
+    "suggestion": "Gusta i nostri ramen artigianali fatti in casa, dal brodo ai noodles di grano (pollo alsaziano e farina del Moulin de Sarralbe)."
+  },
+  {
+    "lang": "zh",
+    "id": "m014",
+    "field": "Yasai Ramen : nom",
+    "fr": "Yasai Ramen",
+    "text": "Yasai Ramen（蔬菜担担拉面）",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "Dans « 蔬菜担担拉面 », 担担 ajoute au nom la précision « tantan ». Le nom Yasai Ramen signifie simplement « ramen aux légumes ».",
+    "suggestion": "Yasai Ramen（蔬菜拉面）"
+  },
+  {
+    "lang": "zh",
+    "id": "m056",
+    "field": "Catégorie : note de bas",
+    "fr": "Inclus : un sirop à l'eau et une boule de glace au choix.",
+    "text": "含一杯风味糖浆水和一个自选口味冰淇淋球。",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« 一个自选口味冰淇淋球 » empile les précisions de façon peu naturelle. Une mention entre parenthèses indique clairement que le choix porte sur le parfum de la glace.",
+    "suggestion": "含一杯风味糖浆水和一球冰淇淋（口味自选）。"
+  },
+  {
+    "lang": "zh",
+    "id": "m120",
+    "field": "Diabolo : nom",
+    "fr": "Diabolo",
+    "text": "Diabolo（糖浆柠檬汽水）",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "« Diabolo » est un nom français, pas un nom japonais à conserver. Le libellé chinois entre parenthèses suffit comme titre.",
+    "suggestion": "糖浆柠檬汽水"
+  },
+  {
+    "lang": "zh",
+    "id": "m176",
+    "field": "Thés verts japonais : description",
+    "fr": "Au choix : genmaïcha, sencha, Fleur de Geisha, sencha agrumes ou Grand jasmin Chun Feng.",
+    "text": "可选：genmaïcha（玄米茶）、sencha（煎茶）、Fleur de Geisha、sencha agrumes（柑橘煎茶）或 Grand jasmin Chun Feng。",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "Dans « sencha agrumes（柑橘煎茶） », seul « sencha » est un nom japonais à conserver. Le qualificatif français « agrumes » fait double emploi avec 柑橘.",
+    "suggestion": "可选：genmaïcha（玄米茶）、sencha（煎茶）、Fleur de Geisha、柑橘味 sencha（煎茶）或 Grand jasmin Chun Feng。"
+  },
+  {
+    "lang": "zh",
+    "id": "m049",
+    "field": "Catégorie : description",
+    "fr": "Pour les enfants de moins de 10 ans.",
+    "text": "适合未满10岁的儿童。",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« 适合 » signifie « convient à » et présente l’âge comme une recommandation. Le français indique à qui le menu est destiné.",
+    "suggestion": "供未满10岁的儿童享用。"
+  },
+  {
+    "lang": "zh",
+    "id": "m065",
+    "field": "Café ou thé gourmand : description",
+    "fr": "Mini financier matcha, macaron exotique, mochi sésame noir et une boule de glace",
+    "text": "迷你抹茶费南雪、热带风味马卡龙、黑芝麻麻糬和一个冰淇淋球",
+    "verdict": "issue",
+    "severity": "major",
+    "problem_fr": "« 黑芝麻麻糬 » omet le nom japonais « mochi », qui désigne ici l’un des desserts servis. Pour le public de Chine continentale, 麻薯 est la graphie usuelle.",
+    "suggestion": "迷你抹茶费南雪、热带风味马卡龙、黑芝麻 mochi（麻薯）和一球冰淇淋"
+  },
+  {
+    "lang": "zh",
+    "id": "m173",
+    "field": "Japanese Coffee : description",
+    "fr": "Expresso, whisky japonais et chantilly.",
+    "text": "意式浓缩咖啡、日本威士忌和打发鲜奶油。",
+    "verdict": "issue",
+    "severity": "minor",
+    "problem_fr": "« 意式浓缩咖啡 » est compréhensible, mais le glossaire retient la forme courte 浓缩咖啡 pour « expresso ».",
+    "suggestion": "浓缩咖啡、日本威士忌和打发鲜奶油。"
+  }
+]

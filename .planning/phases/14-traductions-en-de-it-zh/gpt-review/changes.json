@@ -1,0 +1,820 @@
+{
+ "menu": [
+  {
+   "lang": "zh",
+   "id": "m008",
+   "path": "items.edamame.name",
+   "from": "Edamame（盐水毛豆）",
+   "to": "Edamame（毛豆）",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m014",
+   "path": "items.yasai-ramen.name",
+   "from": "Yasai Ramen（素食担担拉面）",
+   "to": "Yasai Ramen（蔬菜拉面）",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m056",
+   "path": "categories.menu-enfant.footnote",
+   "from": "含一杯果味糖浆水和一个自选口味冰淇淋球。",
+   "to": "含一杯风味糖浆水和一球冰淇淋（口味自选）。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m118",
+   "path": "items.sirop-a-leau.name",
+   "from": "果味糖浆水",
+   "to": "风味糖浆水",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m120",
+   "path": "items.diabolo.name",
+   "from": "Diabolo（果味汽水）",
+   "to": "糖浆柠檬汽水",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m172",
+   "path": "items.japanese-coffee.name",
+   "from": "日式咖啡",
+   "to": "Japanese Coffee（日式威士忌咖啡）",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m176",
+   "path": "items.thes-verts-japonais.description",
+   "from": "可选：玄米茶、煎茶、Fleur de Geisha、柑橘煎茶或 Grand jasmin Chun Feng。",
+   "to": "可选：genmaïcha（玄米茶）、sencha（煎茶）、Fleur de Geisha、sencha agrumes（柑橘煎茶）或 Grand jasmin Chun Feng。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m011",
+   "path": "categories.tantan-umai.description",
+   "from": "本店以白芝麻为基础的招牌料理。",
+   "to": "本店招牌面，均以白芝麻为基底。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m049",
+   "path": "categories.menu-enfant.description",
+   "from": "适合10岁以下儿童。",
+   "to": "供未满10岁的儿童享用。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m058",
+   "path": "categories.extras.description",
+   "from": "可为您的面碗加料。",
+   "to": "可按喜好给面加料。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m065",
+   "path": "items.cafe-the-gourmand.description",
+   "from": "迷你抹茶费南雪、异国风味马卡龙、黑芝麻麻糬和一个冰淇淋球",
+   "to": "迷你抹茶费南雪、热带风味马卡龙、黑芝麻麻糬和一个冰淇淋球",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m081",
+   "path": "items.coedo-ipa.name",
+   "from": "Coedo IPA ~ 4,5°",
+   "to": "Coedo IPA ~ 4.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m126",
+   "path": "items.zaku.name",
+   "from": "Zaku ~ 15,5°",
+   "to": "Zaku ~ 15.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m127",
+   "path": "items.kinrei.name",
+   "from": "Kinrei ~ 15,5°",
+   "to": "Kinrei ~ 15.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m131",
+   "path": "items.jidai-okure.name",
+   "from": "Jidai okure ~ 15,5°",
+   "to": "Jidai okure ~ 15.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m133",
+   "path": "items.junmaishu.name",
+   "from": "Junmaishu ~ 15,5°",
+   "to": "Junmaishu ~ 15.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m135",
+   "path": "items.atelier-du-sake.name",
+   "from": "Atelier du saké ~ 17,5°",
+   "to": "Atelier du saké ~ 17.5°",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m095",
+   "path": "items.ginger-highball.description",
+   "from": "生姜风味版本。",
+   "to": "生姜风味款。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m125",
+   "path": "categories.sakes-japonais.description",
+   "from": "每杯10cl（品鉴三杯除外）。",
+   "to": "每杯10cl（三杯品鉴组合除外）。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m128",
+   "path": "items.kinrei.description",
+   "from": "圆润、果香、丝滑。",
+   "to": "口感圆润丝滑，带有果香。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m130",
+   "path": "items.fu.description",
+   "from": "果香，十分轻盈。",
+   "to": "带有果香，口感十分轻盈。",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m137",
+   "path": "items.trio-degustation.name",
+   "from": "清酒品鉴三杯",
+   "to": "清酒三杯品鉴组合",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m152",
+   "path": "items.ryoma.name",
+   "from": "Ryoma，琥珀朗姆酒",
+   "to": "Ryoma 琥珀朗姆酒",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m154",
+   "path": "items.kiyomi.name",
+   "from": "Kiyomi，白朗姆酒",
+   "to": "Kiyomi 白朗姆酒",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "id": "m173",
+   "path": "items.japanese-coffee.description",
+   "from": "意式浓缩咖啡、日本威士忌和鲜奶油。",
+   "to": "意式浓缩咖啡、日本威士忌和打发鲜奶油。",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m005",
+   "path": "items.gyozas.description",
+   "from": "Pan-fried dumplings. Filling of your choice: chicken, pork or vegetables.",
+   "to": "Pan-fried dumplings with your choice of chicken, pork or vegetable filling.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m017",
+   "path": "items.tantan-mazesoba.description",
+   "from": "Noodles to mix without broth, sesame paste, chili oil, minced beef, onsen egg (slow-cooked) and spring onion.",
+   "to": "Brothless noodles with sesame paste, chili oil, minced beef, a slow-cooked onsen egg and spring onion. Mix before eating.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m019",
+   "path": "items.tantan-tsukemen.description",
+   "from": "Noodles and toppings to dip in a spicy sesame broth: marinated egg, spring onion and bamboo shoots.",
+   "to": "Noodles, marinated egg, spring onion and bamboo shoots, served with a spicy sesame broth for dipping.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m023",
+   "path": "items.yuzu-ramen.description",
+   "from": "Clear chicken broth with yuzu juice, chashu (braised chicken), half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "to": "Clear chicken broth with yuzu juice, chicken chashu, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m025",
+   "path": "items.tokyo-ramen.description",
+   "from": "Clear chicken broth, chashu (braised pork), half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "to": "Clear chicken broth, pork chashu, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m027",
+   "path": "items.wantan-ramen.description",
+   "from": "Chicken broth, chashu (braised chicken), chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "to": "Chicken broth, chicken chashu, chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m029",
+   "path": "items.miso-ramen.description",
+   "from": "Rich chicken broth with red miso, chashu (braised pork), half a marinated egg, spring onion and bean sprouts.",
+   "to": "Thick chicken broth with red miso, pork chashu, half a marinated egg, spring onion and bean sprouts.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m033",
+   "path": "categories.mazesoba.description",
+   "from": "Noodles to mix, without broth.",
+   "to": "Noodles served without broth, with toppings to mix in.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m051",
+   "path": "items.little-tokyo.description",
+   "from": "Thick noodles, two karaage (fried chicken), edamame and half a marinated egg.",
+   "to": "Thick noodles, two pieces of karaage (fried chicken), edamame and half a marinated egg.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m056",
+   "path": "categories.menu-enfant.footnote",
+   "from": "Includes a syrup with water and a scoop of ice cream of your choice.",
+   "to": "Includes water with flavoured syrup and a scoop of ice cream of your choice.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m058",
+   "path": "categories.extras.description",
+   "from": "Top up your bowl with our extras.",
+   "to": "Customise your bowl with our extras.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m065",
+   "path": "items.cafe-the-gourmand.description",
+   "from": "Mini matcha financier, exotic macaron, black sesame mochi and a scoop of ice cream",
+   "to": "Mini matcha financier, tropical macaron, black sesame mochi and a scoop of ice cream",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m066",
+   "path": "items.duo-mochis-glaces.name",
+   "from": "Duo of mochi ice cream",
+   "to": "Mochi ice cream duo",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m070",
+   "path": "items.boule-de-glace.name",
+   "from": "Scoop of ice cream of your choice",
+   "to": "Scoop of ice cream (flavour of your choice)",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m073",
+   "path": "items.asahi.name",
+   "from": "Asahi ~ 5°",
+   "to": "Asahi ~ 5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m079",
+   "path": "items.asahi-super-dry.name",
+   "from": "Asahi Super Dry ~ 5°",
+   "to": "Asahi Super Dry ~ 5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m081",
+   "path": "items.coedo-ipa.name",
+   "from": "Coedo IPA ~ 4,5°",
+   "to": "Coedo IPA ~ 4.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m126",
+   "path": "items.zaku.name",
+   "from": "Zaku ~ 15,5°",
+   "to": "Zaku ~ 15.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m127",
+   "path": "items.kinrei.name",
+   "from": "Kinrei ~ 15,5°",
+   "to": "Kinrei ~ 15.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m129",
+   "path": "items.fu.name",
+   "from": "Fu ~ 8°",
+   "to": "Fu ~ 8%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m131",
+   "path": "items.jidai-okure.name",
+   "from": "Jidai okure ~ 15,5°",
+   "to": "Jidai okure ~ 15.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m133",
+   "path": "items.junmaishu.name",
+   "from": "Junmaishu ~ 15,5°",
+   "to": "Junmaishu ~ 15.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m135",
+   "path": "items.atelier-du-sake.name",
+   "from": "Atelier du saké ~ 17,5°",
+   "to": "Atelier du saké ~ 17.5%",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m095",
+   "path": "items.ginger-highball.description",
+   "from": "The ginger version.",
+   "to": "A ginger twist on the highball.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m103",
+   "path": "items.nana.description",
+   "from": "Gin, lychee, rose, lemon and lemonade.",
+   "to": "Gin, lychee, rose, lemon and sparkling lemonade.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m108",
+   "path": "items.lovely.description",
+   "from": "Rose, lychee, lemon and lemonade.",
+   "to": "Rose, lychee, lemon and sparkling lemonade.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m110",
+   "path": "items.yuzu-maison.name",
+   "from": "Homemade yuzu",
+   "to": "Homemade yuzu iced tea",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m116",
+   "path": "items.ramune.description",
+   "from": "Japanese soda, choice of yuzu, strawberry or lychee.",
+   "to": "Japanese soda. Choice of yuzu, strawberry or lychee.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m118",
+   "path": "items.sirop-a-leau.name",
+   "from": "Syrup with water",
+   "to": "Water with flavoured syrup",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m119",
+   "path": "items.sirop-a-leau.description",
+   "from": "grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+   "to": "Grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m121",
+   "path": "items.diabolo.description",
+   "from": "Lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+   "to": "Sparkling lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose.",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m123",
+   "path": "items.lisbeth.name",
+   "from": "Lisbeth blue, green, red",
+   "to": "Lisbeth (blue, green or red)",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m162",
+   "path": "items.annee-lumiere-2023.name",
+   "from": "Année Lumière vintage 2023",
+   "to": "Année Lumière 2023",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "id": "m178",
+   "path": "items.infusions.description",
+   "from": "Selection depending on availability.",
+   "to": "Selection subject to availability.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m007",
+   "path": "items.takoyaki.description",
+   "from": "Zart schmelzende Bällchen mit Oktopus",
+   "to": "Bällchen mit Oktopus, innen zart und weich",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m013",
+   "path": "items.tantan-ramen.description",
+   "from": "Hühnerbrühe mit Sesam, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+   "to": "Sesam-Hühnerbrühe, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m015",
+   "path": "items.yasai-ramen.description",
+   "from": "Gemüsebrühe mit Sesam, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+   "to": "Sesam-Gemüsebrühe, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m017",
+   "path": "items.tantan-mazesoba.description",
+   "from": "Nudeln zum Mischen ohne Brühe, Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel.",
+   "to": "Nudeln ohne Brühe mit Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel. Vor dem Essen alles vermengen.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m027",
+   "path": "items.wantan-ramen.description",
+   "from": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wan-Tans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+   "to": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wantans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m029",
+   "path": "items.miso-ramen.description",
+   "from": "Kräftige Hühnerbrühe mit rotem Miso, Schweine-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel und Sojasprossen.",
+   "to": "Sämige Hühnerbrühe mit rotem Miso, Schweine-Chashu, einem halben marinierten Ei, Frühlingszwiebel und Sojasprossen.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m031",
+   "path": "items.miso-vegetarien.description",
+   "from": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+   "to": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und einem halben marinierten Ei.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m033",
+   "path": "categories.mazesoba.description",
+   "from": "Nudeln zum Mischen, ohne Brühe.",
+   "to": "Nudeln ohne Brühe. Vor dem Essen mit den Toppings vermengen.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m056",
+   "path": "categories.menu-enfant.footnote",
+   "from": "Inklusive: ein Sirup mit Wasser und eine Eiskugel nach Wahl.",
+   "to": "Im Menü enthalten: Wasser mit Sirup und eine Kugel Eis nach Wahl.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m058",
+   "path": "categories.extras.description",
+   "from": "Ergänzen Sie Ihre Schüssel mit unseren Extras.",
+   "to": "Ergänzen Sie Ihr Gericht mit unseren Extras.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m073",
+   "path": "items.asahi.name",
+   "from": "Asahi ~ 5°",
+   "to": "Asahi ~ 5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m079",
+   "path": "items.asahi-super-dry.name",
+   "from": "Asahi Super Dry ~ 5°",
+   "to": "Asahi Super Dry ~ 5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m081",
+   "path": "items.coedo-ipa.name",
+   "from": "Coedo IPA ~ 4,5°",
+   "to": "Coedo IPA ~ 4,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m126",
+   "path": "items.zaku.name",
+   "from": "Zaku ~ 15,5°",
+   "to": "Zaku ~ 15,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m127",
+   "path": "items.kinrei.name",
+   "from": "Kinrei ~ 15,5°",
+   "to": "Kinrei ~ 15,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m129",
+   "path": "items.fu.name",
+   "from": "Fu ~ 8°",
+   "to": "Fu ~ 8 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m131",
+   "path": "items.jidai-okure.name",
+   "from": "Jidai okure ~ 15,5°",
+   "to": "Jidai okure ~ 15,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m133",
+   "path": "items.junmaishu.name",
+   "from": "Junmaishu ~ 15,5°",
+   "to": "Junmaishu ~ 15,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m135",
+   "path": "items.atelier-du-sake.name",
+   "from": "Atelier du saké ~ 17,5°",
+   "to": "Atelier du saké ~ 17,5 % vol",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m110",
+   "path": "items.yuzu-maison.name",
+   "from": "Yuzu hausgemacht",
+   "to": "Hausgemachter Yuzu-Eistee",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m125",
+   "path": "categories.sakes-japonais.description",
+   "from": "Ausschank zu 10cl, außer Verkostungs-Trio.",
+   "to": "Je 10cl, außer beim Verkostungs-Trio.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m172",
+   "path": "items.japanese-coffee.name",
+   "from": "Japanischer Kaffee",
+   "to": "Japanese Coffee",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m017",
+   "path": "items.tantan-mazesoba.description",
+   "from": "Noodles da mescolare senza brodo, pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto.",
+   "to": "Noodles senza brodo da mescolare con pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m056",
+   "path": "categories.menu-enfant.footnote",
+   "from": "Incluso: uno sciroppo con acqua e una pallina di gelato a scelta.",
+   "to": "Il menù comprende uno sciroppo diluito in acqua e una pallina di gelato a scelta.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m069",
+   "path": "items.tiramisu-framboise-litchi.name",
+   "from": "Tiramisù lampone e litchi",
+   "to": "Tiramisù al lampone e litchi",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m103",
+   "path": "items.nana.description",
+   "from": "Gin, litchi, rosa, limone e limonata.",
+   "to": "Gin, litchi, rosa, limone e limonata frizzante.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m108",
+   "path": "items.lovely.description",
+   "from": "Rosa, litchi, limone e limonata.",
+   "to": "Rosa, litchi, limone e limonata frizzante.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m110",
+   "path": "items.yuzu-maison.name",
+   "from": "Yuzu fatto in casa",
+   "to": "Tè freddo allo yuzu fatto in casa",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m116",
+   "path": "items.ramune.description",
+   "from": "Bibita giapponese, a scelta: yuzu, fragola o litchi.",
+   "to": "Bibita giapponese. Gusti a scelta: yuzu, fragola o litchi.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m118",
+   "path": "items.sirop-a-leau.name",
+   "from": "Sciroppo con acqua",
+   "to": "Acqua e sciroppo",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m121",
+   "path": "items.diabolo.description",
+   "from": "Limonata con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+   "to": "Limonata frizzante con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m125",
+   "path": "categories.sakes-japonais.description",
+   "from": "Servito da 10cl, tranne il trio degustazione.",
+   "to": "10cl al bicchiere, tranne la degustazione di tre sakè.",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m137",
+   "path": "items.trio-degustation.name",
+   "from": "Trio degustazione",
+   "to": "Degustazione di tre sakè",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "id": "m172",
+   "path": "items.japanese-coffee.name",
+   "from": "Caffè giapponese",
+   "to": "Japanese Coffee",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "id": "m023",
+   "path": "items.yuzu-ramen.description",
+   "from": "Klare Hühnerbrühe mit Yuzusaft, Hähnchen-Chashu, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+   "to": "Klare Hühnerbrühe mit Yuzusaft, Hähnchen-Chashu, einem halben marinierten Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+   "source": "claude"
+  },
+  {
+   "lang": "de",
+   "id": "m118",
+   "path": "items.sirop-a-leau.name",
+   "from": "Sirup mit Wasser",
+   "to": "Wasser mit Sirup",
+   "source": "claude"
+  }
+ ],
+ "ui": [
+  {
+   "lang": "zh",
+   "key": "menu.badge.bestseller",
+   "to": "本店热销",
+   "source": "gpt"
+  },
+  {
+   "lang": "zh",
+   "key": "meta.menu.description",
+   "to": "浏览 Umaï Ramen 的菜单：从汤底到面条全部自制的拉面和 Mazesoba（日式拌面），以及小吃、甜点和饮品。选用新鲜的本地食材，每日现做。",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "key": "menu.subtitle",
+   "to": "Dishes made with passion using fresh, local ingredients",
+   "source": "gpt"
+  },
+  {
+   "lang": "en",
+   "key": "menu.badge.vegetarianOption",
+   "to": "Vegetarian option available",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "key": "menu.subtitle",
+   "to": "Wir kochen mit Leidenschaft und verwenden frische Zutaten aus der Region.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "key": "menu.intro",
+   "to": "Genießen Sie unsere handwerklich hergestellten Ramen: Von der Brühe bis zu den Weizennudeln ist alles hausgemacht (Hähnchen aus dem Elsass, Mehl aus der Mühle von Sarralbe).",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "key": "consent.message",
+   "to": "Diese Website verwendet Cookies zur Reichweitenmessung.",
+   "source": "gpt"
+  },
+  {
+   "lang": "de",
+   "key": "orderModal.deliveryDesc",
+   "to": "Lieferung nach Hause über Uber Eats",
+   "source": "gpt"
+  },
+  {
+   "lang": "it",
+   "key": "menu.intro",
+   "to": "Gusta i nostri ramen artigianali fatti in casa, dal brodo ai noodles di grano (pollo alsaziano e farina del mulino di Sarralbe).",
+   "source": "gpt"
+  }
+ ]
+}

@@ -1,0 +1,777 @@
+{
+ "zh:m008": {
+  "decision": "accept",
+  "note": "Mineur plutôt que majeur : « 毛豆 » suffit, la description précise déjà la fleur de sel.",
+  "final": "Edamame（毛豆）"
+ },
+ "zh:m014": {
+  "decision": "accept",
+  "note": "D'accord pour retirer « 素食 » (végétarien), qui peut faire croire à un plat sans œuf alors qu'il y a un demi-œuf ; la rubrique « 担担面 » et la description disent déjà que c'est un tantan.",
+  "final": "Yasai Ramen（蔬菜拉面）",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "zh:m019": {
+  "decision": "reject",
+  "note": "« 笋干 » est le terme courant des cartes de ramen en Chine pour le menma (bambou fermenté puis séché) ; « 竹笋 » évoque la pousse fraîche."
+ },
+ "zh:m023": {
+  "decision": "reject",
+  "note": "« 笋干 » est le terme courant des cartes de ramen en Chine pour le menma (bambou fermenté puis séché) ; « 竹笋 » évoque la pousse fraîche."
+ },
+ "zh:m025": {
+  "decision": "reject",
+  "note": "« 笋干 » est le terme courant des cartes de ramen en Chine pour le menma (bambou fermenté puis séché) ; « 竹笋 » évoque la pousse fraîche."
+ },
+ "zh:m027": {
+  "decision": "reject",
+  "note": "« 笋干 » est le terme courant des cartes de ramen en Chine pour le menma (bambou fermenté puis séché) ; « 竹笋 » évoque la pousse fraîche."
+ },
+ "zh:m050": {
+  "decision": "reject",
+  "note": "Nom propre du menu enfant, gardé tel quel dans toutes les langues ; la rubrique « 儿童餐 » et la description l'expliquent."
+ },
+ "zh:m056": {
+  "decision": "adapt",
+  "final": "含一杯风味糖浆水和一球冰淇淋（口味自选）。",
+  "note": "D'accord sur « 果味 » (le sirop peut être à la rose) : « 风味 » (aromatisé) ; tournure reprise de la contre-vérification.",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "zh:m075": {
+  "decision": "reject",
+  "note": "Nom de bière gardé tel quel ; la carte ne dit pas ce que contient la bière et je n'invente pas (le sous-titre « 生啤 » indique déjà une pression)."
+ },
+ "zh:m077": {
+  "decision": "reject",
+  "note": "Nom de bière gardé tel quel ; la carte ne dit pas ce que contient la bière et je n'invente pas (le sous-titre « 生啤 » indique déjà une pression)."
+ },
+ "zh:m088": {
+  "decision": "reject",
+  "note": "« Nana » est le nom propre du cocktail : une transcription (娜娜) n'apporte rien, la description liste les ingrédients."
+ },
+ "zh:m098": {
+  "decision": "reject",
+  "note": "Nom propre du cocktail, gardé tel quel comme en EN/DE/IT ; la description dit ce que contient la boisson."
+ },
+ "zh:m100": {
+  "decision": "reject",
+  "note": "Nom propre du cocktail, gardé tel quel comme en EN/DE/IT ; la description dit ce que contient la boisson."
+ },
+ "zh:m102": {
+  "decision": "reject",
+  "note": "« Nana » est le nom propre du cocktail : une transcription (娜娜) n'apporte rien, la description liste les ingrédients."
+ },
+ "zh:m105": {
+  "decision": "reject",
+  "note": "Nom propre du cocktail, gardé tel quel comme en EN/DE/IT ; la description dit ce que contient la boisson. (« 八公 » serait un clin d'œil possible, pas une correction.)"
+ },
+ "zh:m110": {
+  "decision": "reject",
+  "note": "Intitulé français traduit naturellement (« thé glacé maison au yuzu ») ; le nom français reste affiché dessous."
+ },
+ "zh:m117": {
+  "decision": "reject",
+  "note": "Nom du produit tel que vendu en France ; « Coca-Cola Zéro » se comprend partout."
+ },
+ "zh:m118": {
+  "decision": "adapt",
+  "final": "风味糖浆水",
+  "note": "D'accord sur le fond (pas que des parfums de fruits) ; « 风味糖浆水 » est plus naturel que « 糖浆调味水 »."
+ },
+ "zh:m120": {
+  "decision": "accept",
+  "note": "D'accord : « Diabolo » est un nom français, donc traduit entièrement en chinois comme les autres boissons à nom français ; le nom français reste affiché dessous pour le serveur.",
+  "final": "糖浆柠檬汽水",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "zh:m172": {
+  "decision": "accept",
+  "note": "Utile : « 日式咖啡 » seul ne dit pas qu'il y a du whisky.",
+  "final": "Japanese Coffee（日式威士忌咖啡）"
+ },
+ "zh:m176": {
+  "decision": "accept",
+  "note": "Utile : le client peut montrer le nom imprimé au serveur, qui ne lit pas le chinois.",
+  "final": "可选：genmaïcha（玄米茶）、sencha（煎茶）、Fleur de Geisha、sencha agrumes（柑橘煎茶）或 Grand jasmin Chun Feng。",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « sencha agrumes » est gardé tel qu'imprimé pour que le serveur le reconnaisse (proposition de GPT au premier passage)."
+ },
+ "zh:u:menu.badge.bestseller": {
+  "decision": "accept",
+  "note": "Mineur : plus fidèle (« meilleure vente ») ; « 招牌 » voulait dire « spécialité ».",
+  "final": "本店热销"
+ },
+ "zh:u:menu.unit.scoop": {
+  "decision": "reject",
+  "note": "Faux problème : « {count}球 » est un message valide, le chinois n'a pas de pluriel."
+ },
+ "zh:u:menu.intro": {
+  "decision": "reject",
+  "note": "Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible."
+ },
+ "zh:u:consent.moreInfo": {
+  "decision": "reject",
+  "note": "Choix volontaire, aligné sur EN et IT : le lien mène à la politique cookies."
+ },
+ "zh:u:meta.menu.description": {
+  "decision": "adapt",
+  "final": "浏览 Umaï Ramen 的菜单：从汤底到面条全部自制的拉面和 Mazesoba（日式拌面），以及小吃、甜点和饮品。选用新鲜的本地食材，每日现做。",
+  "note": "D'accord sur l'ordre « Mazesoba（日式拌面） » ; je garde « 小吃 », le mot de la rubrique Entrées sur la carte."
+ },
+ "zh:m011": {
+  "decision": "adapt",
+  "final": "本店招牌面，均以白芝麻为基底。",
+  "note": "D'accord, « 以…为基础 » sonne technique ; « 基底 » garde l'idée que le sésame est la base du bouillon, pas un simple assaisonnement."
+ },
+ "zh:m021": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "zh:m049": {
+  "decision": "accept",
+  "note": "D'accord : « 未满10岁 » = strictement moins de 10 ans.",
+  "final": "供未满10岁的儿童享用。",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "zh:m058": {
+  "decision": "accept",
+  "note": "",
+  "final": "可按喜好给面加料。"
+ },
+ "zh:m065": {
+  "decision": "adapt",
+  "final": "迷你抹茶费南雪、热带风味马卡龙、黑芝麻麻糬和一个冰淇淋球",
+  "note": "D'accord pour « 热带风味 » ; je garde « 一个冰淇淋球 », comme ailleurs sur la carte.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : En chinois, la carte traduit les termes japonais (« 抹茶 », « 麻糬 ») ; « 一个冰淇淋球 » comme ailleurs."
+ },
+ "zh:m081": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Coedo IPA ~ 4.5°"
+ },
+ "zh:m126": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Zaku ~ 15.5°"
+ },
+ "zh:m127": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Kinrei ~ 15.5°"
+ },
+ "zh:m131": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Jidai okure ~ 15.5°"
+ },
+ "zh:m133": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Junmaishu ~ 15.5°"
+ },
+ "zh:m135": {
+  "decision": "accept",
+  "note": "Point décimal en chinois.",
+  "final": "Atelier du saké ~ 17.5°"
+ },
+ "zh:m095": {
+  "decision": "adapt",
+  "final": "生姜风味款。",
+  "note": "D'accord, « 版本 » fait « version de produit » ; « 款 » est le mot usuel des cartes pour une variante."
+ },
+ "zh:m125": {
+  "decision": "accept",
+  "note": "",
+  "final": "每杯10cl（三杯品鉴组合除外）。"
+ },
+ "zh:m128": {
+  "decision": "accept",
+  "note": "Style, retenu pour aligner les notes de dégustation des sakés.",
+  "final": "口感圆润丝滑，带有果香。"
+ },
+ "zh:m130": {
+  "decision": "accept",
+  "note": "",
+  "final": "带有果香，口感十分轻盈。"
+ },
+ "zh:m137": {
+  "decision": "accept",
+  "note": "",
+  "final": "清酒三杯品鉴组合"
+ },
+ "zh:m152": {
+  "decision": "accept",
+  "note": "",
+  "final": "Ryoma 琥珀朗姆酒"
+ },
+ "zh:m154": {
+  "decision": "accept",
+  "note": "",
+  "final": "Kiyomi 白朗姆酒"
+ },
+ "zh:m157": {
+  "decision": "reject",
+  "note": "On garde le nom imprimé (lisible par le serveur et les amateurs), suivi du nom chinois, comme pour les autres noms conservés."
+ },
+ "zh:m159": {
+  "decision": "reject",
+  "note": "On garde le nom imprimé (lisible par le serveur et les amateurs), suivi du nom chinois, comme pour les autres noms conservés."
+ },
+ "zh:m166": {
+  "decision": "reject",
+  "note": "« 意式浓缩咖啡 » est le terme le plus courant pour un expresso (GPT le reconnaît idiomatique)."
+ },
+ "zh:m168": {
+  "decision": "reject",
+  "note": "« 意式浓缩咖啡 » est le terme le plus courant pour un expresso (GPT le reconnaît idiomatique)."
+ },
+ "zh:m173": {
+  "decision": "adapt",
+  "final": "意式浓缩咖啡、日本威士忌和打发鲜奶油。",
+  "note": "D'accord pour préciser « 打发 » (montée) ; je garde « 意式浓缩咖啡 », comme sur le reste de la carte.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « 意式浓缩咖啡 » est le terme le plus courant pour un expresso."
+ },
+ "en:m003": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "en:m005": {
+  "decision": "accept",
+  "note": "Style, mais nettement plus naturel.",
+  "final": "Pan-fried dumplings with your choice of chicken, pork or vegetable filling."
+ },
+ "en:m017": {
+  "decision": "accept",
+  "note": "",
+  "final": "Brothless noodles with sesame paste, chili oil, minced beef, a slow-cooked onsen egg and spring onion. Mix before eating."
+ },
+ "en:m019": {
+  "decision": "accept",
+  "note": "Style, mais plus clair : la liste ne se lit plus comme le contenu du bouillon.",
+  "final": "Noodles, marinated egg, spring onion and bamboo shoots, served with a spicy sesame broth for dipping."
+ },
+ "en:m023": {
+  "decision": "accept",
+  "note": "D'accord : « braised » précisait une cuisson que la carte ne donne pas.",
+  "final": "Clear chicken broth with yuzu juice, chicken chashu, half a marinated egg, spring onion, bamboo shoots and bok choy."
+ },
+ "en:m025": {
+  "decision": "accept",
+  "note": "D'accord : « braised » précisait une cuisson que la carte ne donne pas.",
+  "final": "Clear chicken broth, pork chashu, half a marinated egg, spring onion, bamboo shoots and bok choy."
+ },
+ "en:m027": {
+  "decision": "accept",
+  "note": "D'accord : « braised » précisait une cuisson que la carte ne donne pas.",
+  "final": "Chicken broth, chicken chashu, chicken wontons, half a marinated egg, spring onion, bamboo shoots and bok choy."
+ },
+ "en:m029": {
+  "decision": "accept",
+  "note": "",
+  "final": "Thick chicken broth with red miso, pork chashu, half a marinated egg, spring onion and bean sprouts."
+ },
+ "en:m033": {
+  "decision": "accept",
+  "note": "",
+  "final": "Noodles served without broth, with toppings to mix in."
+ },
+ "en:m043": {
+  "decision": "reject",
+  "note": "Style : les précisions « daikon (radish) » et « onsen egg (slow-cooked) » figurent partout sur la carte, je garde l'uniformité."
+ },
+ "en:m051": {
+  "decision": "accept",
+  "note": "",
+  "final": "Thick noodles, two pieces of karaage (fried chicken), edamame and half a marinated egg."
+ },
+ "en:m056": {
+  "decision": "adapt",
+  "final": "Includes water with flavoured syrup and a scoop of ice cream of your choice.",
+  "note": "D'accord : l'eau d'abord, comme dans le nom de la boisson ; « a syrup with water » désignait le sirop lui-même.",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "en:m058": {
+  "decision": "accept",
+  "note": "",
+  "final": "Customise your bowl with our extras."
+ },
+ "en:m065": {
+  "decision": "adapt",
+  "final": "Mini matcha financier, tropical macaron, black sesame mochi and a scoop of ice cream",
+  "note": "D'accord pour « tropical » ; sans point final, comme l'imprimé."
+ },
+ "en:m066": {
+  "decision": "accept",
+  "note": "",
+  "final": "Mochi ice cream duo"
+ },
+ "en:m070": {
+  "decision": "adapt",
+  "final": "Scoop of ice cream (flavour of your choice)",
+  "note": "D'accord sur la répétition de « of » ; formulation plus proche de l'original."
+ },
+ "en:m071": {
+  "decision": "reject",
+  "note": "Les majuscules reprennent l'imprimé, où chaque parfum ou ingrédient est un libellé ; même choix dans toutes les langues."
+ },
+ "en:m073": {
+  "decision": "adapt",
+  "final": "Asahi ~ 5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m079": {
+  "decision": "adapt",
+  "final": "Asahi Super Dry ~ 5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m081": {
+  "decision": "adapt",
+  "final": "Coedo IPA ~ 4.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m126": {
+  "decision": "adapt",
+  "final": "Zaku ~ 15.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m127": {
+  "decision": "adapt",
+  "final": "Kinrei ~ 15.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m129": {
+  "decision": "adapt",
+  "final": "Fu ~ 8%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m131": {
+  "decision": "adapt",
+  "final": "Jidai okure ~ 15.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m133": {
+  "decision": "adapt",
+  "final": "Junmaishu ~ 15.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m135": {
+  "decision": "adapt",
+  "final": "Atelier du saké ~ 17.5%",
+  "note": "Point décimal et « % » en anglais ; « ABV » allongerait les noms sur mobile."
+ },
+ "en:m089": {
+  "decision": "reject",
+  "note": "Les majuscules reprennent l'imprimé, où chaque parfum ou ingrédient est un libellé ; même choix dans toutes les langues."
+ },
+ "en:m095": {
+  "decision": "accept",
+  "note": "",
+  "final": "A ginger twist on the highball."
+ },
+ "en:m103": {
+  "decision": "accept",
+  "note": "« Limonade » française = boisson gazeuse : la précision évite la confusion avec une citronnade plate.",
+  "final": "Gin, lychee, rose, lemon and sparkling lemonade."
+ },
+ "en:m108": {
+  "decision": "accept",
+  "note": "« Limonade » française = boisson gazeuse : la précision évite la confusion avec une citronnade plate.",
+  "final": "Rose, lychee, lemon and sparkling lemonade."
+ },
+ "en:m110": {
+  "decision": "accept",
+  "note": "",
+  "final": "Homemade yuzu iced tea"
+ },
+ "en:m112": {
+  "decision": "reject",
+  "note": "Style : « Lychee iced black tea » est une formule de carte naturelle (comme « Peach iced tea »)."
+ },
+ "en:m116": {
+  "decision": "adapt",
+  "final": "Japanese soda. Choice of yuzu, strawberry or lychee.",
+  "note": "D'accord sur la tournure ; je garde « choice of », le français dit « au choix »."
+ },
+ "en:m117": {
+  "decision": "reject",
+  "note": "Nom du produit tel que vendu en France ; « Coca-Cola Zéro » se comprend partout."
+ },
+ "en:m118": {
+  "decision": "accept",
+  "note": "D'accord, « Syrup with water » est un calque.",
+  "final": "Water with flavoured syrup",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "en:m119": {
+  "decision": "accept",
+  "note": "",
+  "final": "Grenadine, strawberry, lemon, peach, lychee, passion fruit or rose."
+ },
+ "en:m121": {
+  "decision": "accept",
+  "note": "« Limonade » française = boisson gazeuse : la précision évite la confusion avec une citronnade plate.",
+  "final": "Sparkling lemonade with syrup: grenadine, strawberry, lemon, peach, lychee, passion fruit or rose."
+ },
+ "en:m123": {
+  "decision": "accept",
+  "note": "",
+  "final": "Lisbeth (blue, green or red)"
+ },
+ "en:m157": {
+  "decision": "reject",
+  "note": "Nom imprimé du vin gardé tel quel (il figure aussi sur l'étiquette)."
+ },
+ "en:m159": {
+  "decision": "reject",
+  "note": "Nom imprimé du vin gardé tel quel (il figure aussi sur l'étiquette)."
+ },
+ "en:m162": {
+  "decision": "accept",
+  "note": "",
+  "final": "Année Lumière 2023"
+ },
+ "en:m176": {
+  "decision": "reject",
+  "note": "« genmaicha » sans tréma est l'orthographe standard hors de France ; le tréma est une convention française."
+ },
+ "en:m178": {
+  "decision": "adapt",
+  "final": "Selection subject to availability.",
+  "note": "D'accord ; « subject to availability » est la formule anglaise consacrée."
+ },
+ "en:u:menu.subtitle": {
+  "decision": "accept",
+  "note": "",
+  "final": "Dishes made with passion using fresh, local ingredients"
+ },
+ "en:u:menu.badge.vegetarianOption": {
+  "decision": "accept",
+  "note": "Style, mais formule usuelle.",
+  "final": "Vegetarian option available"
+ },
+ "en:u:menu.intro": {
+  "decision": "reject",
+  "note": "Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible."
+ },
+ "en:u:consent.message": {
+  "decision": "reject",
+  "note": "Style : « audience measurement » est le terme des bandeaux cookies."
+ },
+ "en:u:consent.moreInfo": {
+  "decision": "reject",
+  "note": "Choix volontaire, aligné sur EN et IT : le lien mène à la politique cookies."
+ },
+ "en:u:footer.terms": {
+  "decision": "reject",
+  "note": "Le libellé reprend le titre de la page des conditions (« Terms and Conditions »), vers laquelle le lien mène."
+ },
+ "de:m007": {
+  "decision": "accept",
+  "note": "Style, mais « zart schmelzend » évoque plutôt le chocolat.",
+  "final": "Bällchen mit Oktopus, innen zart und weich"
+ },
+ "de:m013": {
+  "decision": "adapt",
+  "final": "Sesam-Hühnerbrühe, Chiliöl, Rinderhack, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+  "note": "Je reprends « Sesam-Hühnerbrühe », qui lève l'ambiguïté grammaticale de « mit … und ein halbes Ei ». Pas d'accord sur « Daikon » seul : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m015": {
+  "decision": "adapt",
+  "final": "Sesam-Gemüsebrühe, Chiliöl, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und ein halbes mariniertes Ei.",
+  "note": "GPT pointe une vraie faute d'accord (« mit … und ein halbes Ei ») : je la corrige par « Sesam-Gemüsebrühe ». Pas d'accord sur « Daikon » seul : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m017": {
+  "decision": "accept",
+  "note": "",
+  "final": "Nudeln ohne Brühe mit Sesampaste, Chiliöl, Rinderhack, Onsen-Ei und Frühlingszwiebel. Vor dem Essen alles vermengen."
+ },
+ "de:m027": {
+  "decision": "adapt",
+  "final": "Hühnerbrühe, Hähnchen-Chashu, Hähnchen-Wantans, ein halbes mariniertes Ei, Frühlingszwiebel, Bambussprossen und Pak Choi.",
+  "note": "D'accord pour la graphie « Wantan » du nom du plat ; formulation plus courte."
+ },
+ "de:m029": {
+  "decision": "adapt",
+  "final": "Sämige Hühnerbrühe mit rotem Miso, Schweine-Chashu, einem halben marinierten Ei, Frühlingszwiebel und Sojasprossen.",
+  "note": "D'accord pour « sämig » (épais) ; je corrige aussi l'accord après « mit » (« einem halben marinierten Ei »)."
+ },
+ "de:m031": {
+  "decision": "adapt",
+  "final": "Gemüsebrühe mit rotem Miso, Teriyaki-Tofu, Sojasprossen, Pak Choi, Rettich (Daikon) und einem halben marinierten Ei.",
+  "note": "D'accord pour l'accord après « mit » (« einem halben marinierten Ei »). Pas d'accord sur « Daikon » seul : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m033": {
+  "decision": "accept",
+  "note": "",
+  "final": "Nudeln ohne Brühe. Vor dem Essen mit den Toppings vermengen."
+ },
+ "de:m035": {
+  "decision": "reject",
+  "note": "« Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m037": {
+  "decision": "reject",
+  "note": "« Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m039": {
+  "decision": "reject",
+  "note": "« Rettich (Daikon) » explique le légume aux clients germanophones (comme « daikon (radish) » en anglais) ; le terme « daikon » est bien présent."
+ },
+ "de:m056": {
+  "decision": "accept",
+  "note": "",
+  "final": "Im Menü enthalten: Wasser mit Sirup und eine Kugel Eis nach Wahl."
+ },
+ "de:m058": {
+  "decision": "accept",
+  "note": "",
+  "final": "Ergänzen Sie Ihr Gericht mit unseren Extras."
+ },
+ "de:m071": {
+  "decision": "reject",
+  "note": "Les majuscules reprennent l'imprimé, où chaque parfum ou ingrédient est un libellé ; même choix dans toutes les langues."
+ },
+ "de:m073": {
+  "decision": "adapt",
+  "final": "Asahi ~ 5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m079": {
+  "decision": "adapt",
+  "final": "Asahi Super Dry ~ 5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m081": {
+  "decision": "adapt",
+  "final": "Coedo IPA ~ 4,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m126": {
+  "decision": "adapt",
+  "final": "Zaku ~ 15,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m127": {
+  "decision": "adapt",
+  "final": "Kinrei ~ 15,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m129": {
+  "decision": "adapt",
+  "final": "Fu ~ 8 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m131": {
+  "decision": "adapt",
+  "final": "Jidai okure ~ 15,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m133": {
+  "decision": "adapt",
+  "final": "Junmaishu ~ 15,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m135": {
+  "decision": "adapt",
+  "final": "Atelier du saké ~ 17,5 % vol",
+  "note": "En allemand, le degré s'écrit « % vol » (espaces insécables : le nombre et l'unité ne se séparent pas en fin de ligne)."
+ },
+ "de:m084": {
+  "decision": "reject",
+  "note": "Typographie de l'imprimé conservée (« 25cl » sans espace), identique dans toutes les langues."
+ },
+ "de:m091": {
+  "decision": "reject",
+  "note": "Typographie de l'imprimé conservée (« 25cl » sans espace), identique dans toutes les langues."
+ },
+ "de:m097": {
+  "decision": "reject",
+  "note": "Typographie de l'imprimé conservée (« 25cl » sans espace), identique dans toutes les langues."
+ },
+ "de:m139": {
+  "decision": "reject",
+  "note": "Typographie de l'imprimé conservée (« 25cl » sans espace), identique dans toutes les langues."
+ },
+ "de:m141": {
+  "decision": "reject",
+  "note": "Typographie de l'imprimé conservée (« 25cl » sans espace), identique dans toutes les langues."
+ },
+ "de:m110": {
+  "decision": "accept",
+  "note": "",
+  "final": "Hausgemachter Yuzu-Eistee"
+ },
+ "de:m125": {
+  "decision": "adapt",
+  "final": "Je 10cl, außer beim Verkostungs-Trio.",
+  "note": "D'accord sur la tournure ; « 10cl » sans espace comme le reste de la carte.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « 10cl » sans espace comme le reste de la carte ; « Verkostungs-Trio » reprend le nom de l'article."
+ },
+ "de:m157": {
+  "decision": "reject",
+  "note": "Nom imprimé du vin gardé tel quel (il figure aussi sur l'étiquette)."
+ },
+ "de:m172": {
+  "decision": "accept",
+  "note": "D'accord : comme « Irish Coffee », le nom ne se traduit pas ; « Japanischer Kaffee » évoque un café venu du Japon.",
+  "final": "Japanese Coffee"
+ },
+ "de:u:menu.subtitle": {
+  "decision": "accept",
+  "note": "",
+  "final": "Wir kochen mit Leidenschaft und verwenden frische Zutaten aus der Region."
+ },
+ "de:u:menu.intro": {
+  "decision": "adapt",
+  "final": "Genießen Sie unsere handwerklich hergestellten Ramen: Von der Brühe bis zu den Weizennudeln ist alles hausgemacht (Hähnchen aus dem Elsass, Mehl aus der Mühle von Sarralbe).",
+  "note": "D'accord sur la lourdeur « handgemachten … hausgemacht ». Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible."
+ },
+ "de:u:consent.message": {
+  "decision": "accept",
+  "note": "Style, mais terme usuel des bandeaux cookies.",
+  "final": "Diese Website verwendet Cookies zur Reichweitenmessung."
+ },
+ "de:u:orderModal.deliveryDesc": {
+  "decision": "adapt",
+  "final": "Lieferung nach Hause über Uber Eats",
+  "note": "D'accord, l'ordre des mots calquait le français."
+ },
+ "de:u:meta.menu.description": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:m003": {
+  "decision": "reject",
+  "note": "« fatto in casa » est la formule usuelle ; le texte actuel est correct."
+ },
+ "it:m017": {
+  "decision": "accept",
+  "note": "",
+  "final": "Noodles senza brodo da mescolare con pasta di sesamo, olio al peperoncino, manzo macinato, uovo onsen e cipollotto."
+ },
+ "it:m023": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:m025": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:m043": {
+  "decision": "reject",
+  "note": "La précision explique ce que sont les udon (par définition des nouilles de blé) ; le français ne l'explique pas."
+ },
+ "it:m051": {
+  "decision": "reject",
+  "note": "Erreur de GPT : le karaage de la carte est bien du poulet (« Poulet mariné et frit maison »)."
+ },
+ "it:m056": {
+  "decision": "accept",
+  "note": "",
+  "final": "Il menù comprende uno sciroppo diluito in acqua e una pallina di gelato a scelta."
+ },
+ "it:m060": {
+  "decision": "reject",
+  "note": "La précision explique ce qu'est un œuf onsen, comme en anglais."
+ },
+ "it:m069": {
+  "decision": "adapt",
+  "final": "Tiramisù al lampone e litchi",
+  "note": "D'accord, harmonisé avec « Tiramisù al matcha »."
+ },
+ "it:m071": {
+  "decision": "reject",
+  "note": "Les majuscules reprennent l'imprimé, où chaque parfum ou ingrédient est un libellé ; même choix dans toutes les langues."
+ },
+ "it:m089": {
+  "decision": "reject",
+  "note": "Les majuscules reprennent l'imprimé, où chaque parfum ou ingrédient est un libellé ; même choix dans toutes les langues."
+ },
+ "it:m096": {
+  "decision": "reject",
+  "note": "Style : « cocktail signature » est courant dans les bars italiens."
+ },
+ "it:m103": {
+  "decision": "accept",
+  "note": "« Limonade » française = boisson gazeuse : la précision évite la confusion avec une citronnade plate.",
+  "final": "Gin, litchi, rosa, limone e limonata frizzante."
+ },
+ "it:m108": {
+  "decision": "accept",
+  "note": "« Limonade » française = boisson gazeuse : la précision évite la confusion avec une citronnade plate.",
+  "final": "Rosa, litchi, limone e limonata frizzante."
+ },
+ "it:m110": {
+  "decision": "adapt",
+  "final": "Tè freddo allo yuzu fatto in casa",
+  "note": "D'accord : c'est le thé glacé qui est fait maison."
+ },
+ "it:m116": {
+  "decision": "adapt",
+  "final": "Bibita giapponese. Gusti a scelta: yuzu, fragola o litchi.",
+  "note": "D'accord sur la tournure ; je garde « Bibita giapponese », qui explique ce qu'est le Ramune.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : « Bibita giapponese » explique ce qu'est le Ramune (le français ne le dit pas) ; GPT ne l'avait pas relevé au premier passage."
+ },
+ "it:m117": {
+  "decision": "reject",
+  "note": "Nom du produit tel que vendu en France ; « Coca-Cola Zéro » se comprend partout."
+ },
+ "it:m118": {
+  "decision": "accept",
+  "note": "",
+  "final": "Acqua e sciroppo"
+ },
+ "it:m120": {
+  "decision": "reject",
+  "note": "On garde le nom « Diabolo » comme en EN/DE ; la description dit ce que c'est."
+ },
+ "it:m121": {
+  "decision": "adapt",
+  "final": "Limonata frizzante con sciroppo: granatina, fragola, limone, pesca, litchi, frutto della passione o rosa.",
+  "note": "Le nom « Diabolo » reste, donc la description garde « limonata con sciroppo » ; j'ajoute « frizzante » comme pour le Nana et le Lovely."
+ },
+ "it:m125": {
+  "decision": "adapt",
+  "final": "10cl al bicchiere, tranne la degustazione di tre sakè.",
+  "note": "D'accord, « Servito da 10cl » n'est pas idiomatique ; « al bicchiere » (au verre), aligné sur le nom « Degustazione di tre sakè ».",
+  "recheck": "Texte revu suite à la contre-vérification GPT"
+ },
+ "it:m137": {
+  "decision": "accept",
+  "note": "",
+  "final": "Degustazione di tre sakè"
+ },
+ "it:m172": {
+  "decision": "accept",
+  "note": "D'accord : comme « Irish coffee », le nom ne se traduit pas ; « Caffè giapponese » évoque un café venu du Japon.",
+  "final": "Japanese Coffee"
+ },
+ "it:m176": {
+  "decision": "reject",
+  "note": "« genmaicha » sans tréma est l'orthographe standard hors de France ; le tréma est une convention française."
+ },
+ "it:m178": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:u:menu.subtitle": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:u:menu.intro": {
+  "decision": "adapt",
+  "final": "Gusta i nostri ramen artigianali fatti in casa, dal brodo ai noodles di grano (pollo alsaziano e farina del mulino di Sarralbe).",
+  "note": "D'accord sur le tutoiement (le reste de l'interface dit « Prenota », « Ordina »). Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible.",
+  "recheck": "Maintenu malgré une nouvelle remarque de GPT : Dans la phrase française, « moulin de Sarralbe » est écrit comme un lieu, pas comme une marque : le traduire est naturel et plus lisible."
+ },
+ "it:u:consent.message": {
+  "decision": "reject",
+  "note": "Remarque de style : le texte actuel est correct et naturel."
+ },
+ "it:u:footer.terms": {
+  "decision": "reject",
+  "note": "Le libellé reprend le titre de la page des conditions (« Terms and Conditions »), vers laquelle le lien mène."
+ }
+}

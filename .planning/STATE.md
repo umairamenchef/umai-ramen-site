@@ -25,8 +25,8 @@ See: .planning/PROJECT.md (updated 2026-11-22 after v2.2 milestone opening)
 
 Phase: 15 of 15 (v2.2) — ALL PHASES COMPLETE (12 ✓, 13 ✓, 14 ✓, 15 ✓)
 Plan: —
-Status: v2.2 delivered & deployed on https://umai-ramen.fr (VPS 475c880, 2026-11-24). Formal milestone archive (`/gsd:complete-milestone`) intentionally skipped at EK's request to speed up — run it later if wanted.
-Last activity: 2026-11-24 — Phase 15 (QR codes & print supports) live; lean verification passed.
+Status: v2.2 delivered & deployed on https://umai-ramen.fr (VPS f041fdd, 2026-12-02; was 475c880 on 2026-11-24). Formal milestone archive (`/gsd:complete-milestone`) intentionally skipped at EK's request to speed up — run it later if wanted.
+Last activity: 2026-12-02 - Completed quick task 261202-n4b: GPT review of the EN/DE/IT/ZH translations applied (95 menu values in Sanity + 9 interface strings), live and verified.
 
 Next action (EK, non-blocking): real-phone scan of the 5 QR codes; Exaprint order (pick the A6 bleed file matching the product); native review of 14-REVIEW-SHEET.csv (ZH first); review 12-DISCREPANCY-REPORT.md; give the Année Lumière 12/25/50cl prices.
 
@@ -275,6 +275,7 @@ requis). La 2e option est la bonne à terme : turfu.in n'est plus le domaine de 
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 260902-lmz | Supprimer le Click & Collect Flipdish du site | 2026-09-02 | b7c2c10 | [260902-lmz-supprimer-le-click-collect-flipdish-du-s](./quick/260902-lmz-supprimer-le-click-collect-flipdish-du-s/) |
+| 261202-n4b | Appliquer les corrections de traduction issues de la relecture GPT | 2026-12-02 | f041fdd | [261202-n4b-appliquer-les-corrections-de-traduction-](./quick/261202-n4b-appliquer-les-corrections-de-traduction-/) |
 
 ## Session Continuity
 
