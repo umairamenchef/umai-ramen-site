@@ -191,6 +191,7 @@ export default async function HomePage({ params }: Props) {
         title={tHome('signatureTitle')}
         description={tHome('signatureDesc')}
         ctaLabel={tHome('signatureCta')}
+        imageAlt={tHome('signatureImageAlt')}
         price={signature?.price}
       />
 

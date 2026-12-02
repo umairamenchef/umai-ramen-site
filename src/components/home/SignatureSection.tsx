@@ -7,12 +7,15 @@ interface SignatureSectionProps {
   title: string;
   description: string;
   ctaLabel: string;
+  imageAlt: string;
   price?: number;
 }
 
 /**
  * Signature-dish showcase (the Tantan). Full-width band with a large editorial
- * photo (public/signature-tantan.jpg) beside the pitch. Price is optional and
+ * photo (public/signature-tantan-2026.jpg, the 2026 bowl with chili oil, square)
+ * beside the pitch. Square on mobile so the whole bowl shows; 5:4 next to the
+ * text, framed slightly above center where the bowl sits. Price is optional and
  * fed live from Sanity so it stays in sync with the menu.
  */
 export function SignatureSection({
@@ -20,18 +23,20 @@ export function SignatureSection({
   title,
   description,
   ctaLabel,
+  imageAlt,
   price,
 }: SignatureSectionProps) {
   return (
     <section className="bg-umai-bg border-y border-umai-line">
       <div className="grid grid-cols-1 md:grid-cols-2 items-stretch">
-        {/* Image */}
-        <div className="relative aspect-[4/3] md:aspect-auto md:min-h-[520px]">
+        {/* Image: w-full keeps it in its column when the text is taller (the stretched
+            height would otherwise widen it through the aspect ratio) */}
+        <div className="relative w-full aspect-square md:aspect-[5/4] bg-umai-bg-alt">
           <Image
-            src="/signature-tantan.jpg"
-            alt={title}
+            src="/signature-tantan-2026.jpg"
+            alt={imageAlt}
             fill
-            className="object-cover"
+            className="object-cover object-[50%_45%]"
             sizes="(max-width: 768px) 100vw, 50vw"
           />
         </div>
